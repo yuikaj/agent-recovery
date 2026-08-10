@@ -17,6 +17,7 @@ rooms" cannot exercise its top rung.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import shutil
 import subprocess
@@ -40,9 +41,9 @@ COOKING = "tw-cooking"
 # "main" is what the experiments run on. The first measured trajectory on "smoke"
 # finished in 13 steps against an optimal 11, which leaves almost no room for an
 # injected error to propagate into: the agent was already close enough to optimal
-# that its own behaviour could not be distinguished from recovery. Longer
-# recipes, more rooms, closed containers and a bounded inventory are what buy that
-# room back.
+# that its own behaviour could not be distinguished from recovery. A longer recipe
+# and twice the rooms are what buy that room back, taking the optimal solution
+# from 11 moves to 19.
 #
 # ``--drop`` is deliberately absent from both. Bounding inventory capacity yields
 # games the planner cannot solve, so `policy_commands` comes back empty on turn
@@ -103,11 +104,19 @@ def generate(seed: int, out_dir: Path, preset: str = "main", family: str = COOKI
     """
     if preset not in PRESETS:
         raise ValueError(f"unknown preset {preset!r}; have {sorted(PRESETS)}")
+    args = PRESETS[preset]
     out_dir.mkdir(parents=True, exist_ok=True)
-    path = out_dir / f"{family}-{preset}-{seed}.z8"
+    # The filename carries a digest of the arguments, not just the preset's name.
+    # Naming alone is not enough: editing a preset in place leaves games compiled
+    # from the old arguments sitting on disk under the new name, and `generate`
+    # hands them straight back. That happened here — dropping `--drop` from "main"
+    # silently reused games that still had it — and it was caught only because the
+    # oracle guard refuses to run without a policy.
+    digest = hashlib.sha256(" ".join(args).encode()).hexdigest()[:8]
+    path = out_dir / f"{family}-{preset}-{digest}-{seed}.z8"
     if path.exists():
         return path
-    cmd = [_tw_make(), family, *PRESETS[preset], "--seed", str(seed), "--output", str(path)]
+    cmd = [_tw_make(), family, *args, "--seed", str(seed), "--output", str(path)]
     proc = subprocess.run(cmd, capture_output=True, text=True)
     if proc.returncode != 0 or not path.exists():
         raise RuntimeError(f"tw-make failed for seed {seed}:\n{proc.stderr[-2000:]}")

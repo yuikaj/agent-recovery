@@ -108,6 +108,11 @@ class Rollout:
     won: bool = False
     unwinnable: bool = False
     outcome: str = "running"  # won | unwinnable | step_limit | unparsed | error
+    # Why it stopped, when it stopped for a reason other than the game ending.
+    # Discarding this once already cost a full experiment: thirty rollouts came
+    # back as "error" with no record of what the error was, and the success rate
+    # computed over them measured infrastructure, not the agent.
+    stop_reason: str | None = None
 
     @property
     def n_steps(self) -> int:
@@ -158,11 +163,13 @@ def rollout(
         completion = runner.complete(prompt, replicate=replicate)
         if completion.error:
             run.outcome = "error"
+            run.stop_reason = completion.error
             break
 
         proposed = parse_action(completion.raw)
         if proposed is None:
             run.outcome = "unparsed"
+            run.stop_reason = completion.raw[-300:]
             break
 
         action = injection.action if (injection and injection.at_step == i) else proposed

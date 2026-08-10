@@ -1,0 +1,47 @@
+suite: {11: '19 moves', 12: '16 moves', 13: '26 moves', 14: '22 moves', 15: '19 moves', 16: '26 moves'}
+  1/30 rollouts
+  2/30 rollouts
+  3/30 rollouts
+  4/30 rollouts
+  5/30 rollouts
+  6/30 rollouts
+  7/30 rollouts
+  8/30 rollouts
+  9/30 rollouts
+  10/30 rollouts
+  11/30 rollouts
+  12/30 rollouts
+  13/30 rollouts
+  14/30 rollouts
+  15/30 rollouts
+  16/30 rollouts
+  17/30 rollouts
+  18/30 rollouts
+  19/30 rollouts
+  20/30 rollouts
+  21/30 rollouts
+  22/30 rollouts
+  23/30 rollouts
+  24/30 rollouts
+  25/30 rollouts
+  26/30 rollouts
+  27/30 rollouts
+  28/30 rollouts
+  29/30 rollouts
+  30/30 rollouts
+
+success rate: 0.167 [0.000, 0.433]  (clustered by game, n=6 games)
+
+per game: outcomes over replicates
+  seed 11 (optimal 19): {'unwinnable': 5}  steps median 12 sd 12.6 range 10-43
+  seed 12 (optimal 16): {'won': 4, 'step_limit': 1}  steps median 24 sd 10.0 range 17-45
+  seed 13 (optimal 26): {'step_limit': 2, 'unwinnable': 2, 'won': 1}  steps median 34 sd 6.6 range 29-45
+  seed 14 (optimal 22): {'unwinnable': 5}  steps median 15 sd 2.3 range 13-19
+  seed 15 (optimal 19): {'step_limit': 1, 'unwinnable': 4}  steps median 30 sd 7.3 range 24-45
+  seed 16 (optimal 26): {'unwinnable': 5}  steps median 27 sd 5.9 range 17-33
+
+agent's own steps: {'progress': 458, 'free': 124, 'reversible': 174, 'fatal': 21, 'costly': 7}
+  non-progress share: 326/784 = 0.416
+
+calls 784 (318 cached)  cost $3.28
+wrote reports/01_noise_floor.json

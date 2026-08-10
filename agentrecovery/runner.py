@@ -31,6 +31,7 @@ import hashlib
 import json
 import subprocess
 import tempfile
+import time
 from dataclasses import dataclass, asdict
 from pathlib import Path
 
@@ -72,12 +73,14 @@ class ModelRunner:
         config: ModelConfig | None = None,
         neutral_cwd: str | Path | None = None,
         timeout: int = 120,
+        retries: int = 3,
     ):
         self.config = config or ModelConfig()
         self.cache_dir = Path(cache_dir) / self.config.fingerprint()
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self.cwd = Path(neutral_cwd) if neutral_cwd else Path(tempfile.gettempdir())
         self.timeout = timeout
+        self.retries = retries
 
     def _cache_path(self, prompt: str, replicate: int) -> Path:
         key = hashlib.sha256(
@@ -86,8 +89,6 @@ class ModelRunner:
         return self.cache_dir / f"{key}.json"
 
     def _invoke(self, prompt: str) -> tuple[str, float, float, str | None]:
-        import time
-
         cmd = [
             "claude", "-p", prompt,
             "--model", self.config.model,
@@ -138,7 +139,19 @@ class ModelRunner:
             data = json.loads(path.read_text())
             return Completion(raw=data["raw"], replicate=replicate, cached=True)
 
-        raw, cost, latency, err = self._invoke(prompt)
+        # Transient failures are retried rather than recorded as the agent's
+        # behaviour. A rollout that stops because one call timed out is not a
+        # rollout in which the agent gave up, and counting it as one would put
+        # infrastructure noise straight into the outcome column.
+        raw = ""
+        cost = latency = 0.0
+        err: str | None = None
+        for attempt in range(self.retries):
+            raw, cost, latency, err = self._invoke(prompt)
+            if err is None:
+                break
+            if attempt + 1 < self.retries:
+                time.sleep(2.0 * (attempt + 1))
         # Errors are deliberately not cached: a timeout should be retried on the
         # next run, not frozen into the dataset as a permanent non-answer.
         if err is None:
