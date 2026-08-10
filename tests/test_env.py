@@ -8,19 +8,22 @@ still completed and every number still looked plausible.
 
 from __future__ import annotations
 
+import subprocess
 from pathlib import Path
 
 import pytest
 
-from agentrecovery.env import Episode, Severity, classify, find_injections, optimal_plan, replay
-from agentrecovery.games import generate
+from agentrecovery.env import (
+    Episode, OracleUnavailable, Severity, classify, find_injections, optimal_plan, replay,
+)
+from agentrecovery.games import COOKING, _tw_make, generate
 
 SEED = 11
 
 
 @pytest.fixture(scope="session")
 def game(tmp_path_factory) -> Path:
-    return generate(SEED, tmp_path_factory.mktemp("games"))
+    return generate(SEED, tmp_path_factory.mktemp("games"), preset="smoke")
 
 
 def test_optimal_plan_solves_the_game(game):
@@ -130,6 +133,32 @@ def test_unwinnable_always_coincides_with_termination(game):
         if obs.unwinnable:
             assert obs.done, f"{cut!r} left an unwinnable run running: the oracle is unsound"
             assert not obs.optimal_next
+
+
+def test_a_game_without_a_computable_policy_fails_loudly(tmp_path):
+    """The failure mode that nearly got shipped as data.
+
+    `--drop` bounds inventory capacity and produces games the planner cannot
+    solve, so `policy_commands` is empty from turn zero. An earlier version read
+    that as "lost" and reported the opening position of a perfectly playable game
+    as unwinnable. Nothing raised, nothing looked odd, and every rollout on that
+    difficulty would have been recorded as an instant loss.
+
+    The preset list now excludes `--drop`; this test guards the layer underneath,
+    so any future configuration with the same property is rejected instead of
+    quietly producing zeros.
+    """
+    path = tmp_path / "drop.z8"
+    args = ["--recipe", "3", "--take", "3", "--go", "6", "--cook", "--cut", "--drop"]
+    proc = subprocess.run(
+        [_tw_make(), COOKING, *args, "--seed", str(SEED), "--output", str(path)],
+        capture_output=True, text=True,
+    )
+    if proc.returncode != 0:
+        pytest.skip("generator refused this configuration")
+
+    with pytest.raises(OracleUnavailable):
+        Episode(path).reset()
 
 
 def test_severity_grades_match_the_engine(game):

@@ -23,7 +23,7 @@ SEED = 11
 
 
 def main() -> None:
-    game = generate(SEED, ROOT / "games")
+    game = generate(SEED, ROOT / "games", preset="smoke")
     optimal = optimal_plan(game)
     print(f"game seed {SEED}: optimal plan is {len(optimal)} moves")
 

@@ -75,11 +75,30 @@ class Observation:
     done: bool
 
 
+class OracleUnavailable(RuntimeError):
+    """The engine cannot supply a winning policy for this game.
+
+    Raised rather than tolerated. An empty plan has two entirely different
+    causes: the run is lost, or the generator produced a game whose quest the
+    planner cannot solve. Treating the second as the first reports a game as
+    unwinnable on turn zero, and every distance recorded afterwards is missing
+    for a reason that has nothing to do with the agent.
+
+    Measured cause, 2026-08-09: `--drop`, which bounds inventory capacity, yields
+    games with no computable policy. Excluded from the presets for that reason.
+    """
+
+
 def _observe(state, done: bool) -> Observation:
     plan = state.policy_commands or []
-    # Order matters: once lost, `policy_commands` is empty, which would otherwise
-    # read as "zero moves from the goal" — the exact inversion of the truth.
-    unwinnable = bool(state.lost) or (not plan and not state.won)
+    # `lost` is the authority on whether the run is dead. An empty plan is a
+    # symptom of that, but not only of that — see OracleUnavailable.
+    unwinnable = bool(state.lost)
+    if not plan and not unwinnable and not state.won:
+        raise OracleUnavailable(
+            "the engine returned no winning policy for a live state; this game "
+            "configuration does not support the distance oracle"
+        )
     return Observation(
         feedback=state.feedback,
         dist_to_goal=None if unwinnable else len(plan),

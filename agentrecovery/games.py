@@ -27,10 +27,37 @@ from pathlib import Path
 
 COOKING = "tw-cooking"
 
-# Held fixed across the suite so seed is the only thing that varies. --cook and
+# Held fixed within a preset so seed is the only thing that varies. --cook and
 # --cut are what introduce irreversible actions; without them every mistake in a
 # generated game is a navigation mistake, which is the reversible rung only.
-COOKING_ARGS = ["--recipe", "2", "--take", "1", "--go", "6", "--cook", "--cut"]
+#
+# Two presets, because they answer different questions and conflating them would
+# make the test suite quietly depend on the experiment's difficulty setting:
+#
+# "smoke" is small and fast, and every assertion in the test suite was verified
+# against it by hand. Tests pin it explicitly.
+#
+# "main" is what the experiments run on. The first measured trajectory on "smoke"
+# finished in 13 steps against an optimal 11, which leaves almost no room for an
+# injected error to propagate into: the agent was already close enough to optimal
+# that its own behaviour could not be distinguished from recovery. Longer
+# recipes, more rooms, closed containers and a bounded inventory are what buy that
+# room back.
+#
+# ``--drop`` is deliberately absent from both. Bounding inventory capacity yields
+# games the planner cannot solve, so `policy_commands` comes back empty on turn
+# zero and the distance oracle — which the entire study depends on — does not
+# exist. Measured across the difficulty ladder on 2026-08-09:
+#
+#   recipe 2, take 1, go 6,  cook cut          optimal 11
+#   recipe 3, take 3, go 6,  cook cut          optimal 15
+#   recipe 3, take 3, go 6,  open cook cut     optimal 16
+#   recipe 3, take 3, go 12, cook cut          optimal 19
+#   recipe 3, take 3, go 6,  cook cut drop     no policy at all
+PRESETS: dict[str, list[str]] = {
+    "smoke": ["--recipe", "2", "--take", "1", "--go", "6", "--cook", "--cut"],
+    "main": ["--recipe", "3", "--take", "3", "--go", "12", "--cook", "--cut"],
+}
 
 
 @dataclass(frozen=True)
@@ -67,13 +94,20 @@ def _tw_make() -> str:
     )
 
 
-def generate(seed: int, out_dir: Path, family: str = COOKING) -> Path:
-    """Compile one game and return its path, reusing the file if it exists."""
+def generate(seed: int, out_dir: Path, preset: str = "main", family: str = COOKING) -> Path:
+    """Compile one game and return its path, reusing the file if it exists.
+
+    The preset is part of the filename: two games from the same seed at different
+    difficulties are different games, and letting them collide on disk would mean
+    silently running the experiment on whichever was compiled first.
+    """
+    if preset not in PRESETS:
+        raise ValueError(f"unknown preset {preset!r}; have {sorted(PRESETS)}")
     out_dir.mkdir(parents=True, exist_ok=True)
-    path = out_dir / f"{family}-{seed}.z8"
+    path = out_dir / f"{family}-{preset}-{seed}.z8"
     if path.exists():
         return path
-    cmd = [_tw_make(), family, *COOKING_ARGS, "--seed", str(seed), "--output", str(path)]
+    cmd = [_tw_make(), family, *PRESETS[preset], "--seed", str(seed), "--output", str(path)]
     proc = subprocess.run(cmd, capture_output=True, text=True)
     if proc.returncode != 0 or not path.exists():
         raise RuntimeError(f"tw-make failed for seed {seed}:\n{proc.stderr[-2000:]}")
