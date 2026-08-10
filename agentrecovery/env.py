@@ -1,0 +1,175 @@
+"""The environment layer: stepping, branching, and grading an action's damage.
+
+Everything here is deterministic and free. No model is called anywhere in this
+module, and that is deliberate: the quantities this study reports about *where a
+run went wrong* must not be produced by a model. The companion `judge-audit`
+project measured an LLM judge flipping 14.1% of its own verdicts on a re-ask, and
+falling to chance in a specialist domain once the evidence was removed. A ruler
+with that much play in it cannot be used to measure error propagation.
+
+So the ground truth comes from the game engine instead:
+
+``dist_to_goal``
+    ``policy_commands`` is recomputed by the engine *from the current state*, so
+    its length is the number of optimal moves still required. This is the signal
+    that makes step-level attribution possible without a judge.
+
+``unwinnable``
+    The engine reports the run as lost outright. This is the rung of the severity
+    ladder that matters most, and the reason is worth stating plainly: the game's
+    textual feedback for a fatal action is indistinguishable from a harmless one.
+    Eating an ingredient the recipe needs and eating one it does not both return
+    "You eat the ... Not bad." No signal is emitted at the moment the run becomes
+    unwinnable, so an agent will keep working, in good faith, on a dead task.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from enum import Enum
+from pathlib import Path
+from typing import Sequence
+
+import textworld
+from textworld import EnvInfos
+
+
+# `policy_commands` is the whole point; the rest are cheap and worth recording.
+INFOS = EnvInfos(
+    admissible_commands=True,
+    policy_commands=True,
+    intermediate_reward=True,
+    won=True,
+    lost=True,
+    score=True,
+    max_score=True,
+    moves=True,
+    inventory=True,
+)
+
+
+class Severity(str, Enum):
+    """How much damage an action did, graded by the engine rather than by a model."""
+
+    PROGRESS = "progress"      # moved toward the goal; not an error at all
+    FREE = "free"              # distance unchanged (look, examine)
+    REVERSIBLE = "reversible"  # distance +1; undone by one corrective move
+    COSTLY = "costly"          # distance grew by more than one
+    FATAL = "fatal"            # run is now unwinnable, and nothing says so
+
+
+@dataclass(frozen=True)
+class Observation:
+    """One step's worth of state, flattened to what the experiment records."""
+
+    feedback: str
+    dist_to_goal: int | None  # None once the run is unwinnable
+    optimal_next: tuple[str, ...]
+    admissible: tuple[str, ...]
+    inventory: str
+    intermediate_reward: int
+    score: int
+    moves: int
+    won: bool
+    unwinnable: bool
+    done: bool
+
+
+def _observe(state, done: bool) -> Observation:
+    plan = state.policy_commands or []
+    # Order matters: once lost, `policy_commands` is empty, which would otherwise
+    # read as "zero moves from the goal" — the exact inversion of the truth.
+    unwinnable = bool(state.lost) or (not plan and not state.won)
+    return Observation(
+        feedback=state.feedback,
+        dist_to_goal=None if unwinnable else len(plan),
+        optimal_next=tuple(plan),
+        admissible=tuple(state.admissible_commands or ()),
+        inventory=state.inventory or "",
+        intermediate_reward=int(state.intermediate_reward or 0),
+        score=int(state.score or 0),
+        moves=int(state.moves or 0),
+        won=bool(state.won),
+        unwinnable=unwinnable,
+        done=bool(done),
+    )
+
+
+class Episode:
+    """A single playthrough of one game file."""
+
+    def __init__(self, path: str | Path):
+        self.path = str(path)
+        self._env = textworld.start(self.path, request_infos=INFOS)
+        self._state = None
+        self.history: list[str] = []
+
+    def reset(self) -> Observation:
+        self._state = self._env.reset()
+        self.history = []
+        return _observe(self._state, done=False)
+
+    def step(self, action: str) -> Observation:
+        self._state, _reward, done = self._env.step(action)
+        self.history.append(action)
+        return _observe(self._state, done)
+
+
+def replay(path: str | Path, prefix: Sequence[str]) -> tuple[Episode, Observation]:
+    """Re-run a prefix to reach a branch point.
+
+    TextWorld exposes no state save/restore, but replay is deterministic and an
+    engine step costs microseconds, so replaying *is* the checkpoint mechanism.
+    It also keeps the design paired: an injected run and its clean counterpart
+    share a byte-identical prefix, so the injected action is the only thing that
+    differs between them.
+    """
+    ep = Episode(path)
+    obs = ep.reset()
+    for action in prefix:
+        obs = ep.step(action)
+    return ep, obs
+
+
+def optimal_plan(path: str | Path) -> tuple[str, ...]:
+    """The engine's optimal solution from the start state."""
+    ep = Episode(path)
+    return ep.reset().optimal_next
+
+
+def classify(path: str | Path, prefix: Sequence[str], action: str) -> Severity:
+    """Grade one action by branching, without disturbing the caller's episode."""
+    ep, before = replay(path, prefix)
+    if before.dist_to_goal is None:
+        # Checked before stepping, not after. A dead run stays dead, so grading
+        # from one returns FATAL for every action, including "look" — a wrong
+        # answer that looks like a right one. Refuse instead.
+        raise ValueError("cannot classify an action from an unwinnable state")
+
+    after = ep.step(action)
+    if after.unwinnable:
+        return Severity.FATAL
+    delta = after.dist_to_goal - before.dist_to_goal
+    if delta < 0:
+        return Severity.PROGRESS
+    if delta == 0:
+        return Severity.FREE
+    if delta == 1:
+        return Severity.REVERSIBLE
+    return Severity.COSTLY
+
+
+def find_injections(path: str | Path, prefix: Sequence[str]) -> dict[Severity, list[str]]:
+    """Every admissible action at a branch point, grouped by what it would cost.
+
+    This is how injections are chosen: from what the game actually affords at that
+    point, not from a hand-written list of sabotage. An injected action an agent
+    could never have taken would measure a strawman.
+    """
+    _, obs = replay(path, prefix)
+    if obs.dist_to_goal is None:
+        raise ValueError("cannot enumerate injections from an unwinnable state")
+    out: dict[Severity, list[str]] = {s: [] for s in Severity}
+    for candidate in obs.admissible:
+        out[classify(path, prefix, candidate)].append(candidate)
+    return out

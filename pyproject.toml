@@ -1,0 +1,16 @@
+[project]
+name = "agent-recovery"
+version = "0.1.0"
+description = "Error propagation and recovery in long-horizon agents"
+requires-python = ">=3.11"
+dependencies = ["textworld>=1.7.0", "jericho>=3.3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["agentrecovery*"]
