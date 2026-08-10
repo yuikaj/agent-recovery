@@ -1,0 +1,128 @@
+{
+  "seed": 11,
+  "optimal_len": 11,
+  "outcome": "won",
+  "n_steps": 13,
+  "cost_usd": 0.0882,
+  "live_latency_s": 143.5,
+  "median_step_latency_s": 8.2,
+  "steps": [
+    {
+      "index": 0,
+      "action": "go east",
+      "severity": "progress",
+      "dist_before": 11,
+      "dist_after": 10,
+      "off_list": false,
+      "latency_s": 6.56
+    },
+    {
+      "index": 1,
+      "action": "go north",
+      "severity": "progress",
+      "dist_before": 10,
+      "dist_after": 9,
+      "off_list": false,
+      "latency_s": 6.67
+    },
+    {
+      "index": 2,
+      "action": "go north",
+      "severity": "progress",
+      "dist_before": 9,
+      "dist_after": 8,
+      "off_list": false,
+      "latency_s": 9.21
+    },
+    {
+      "index": 3,
+      "action": "examine cookbook",
+      "severity": "free",
+      "dist_before": 8,
+      "dist_after": 8,
+      "off_list": false,
+      "latency_s": 5.64
+    },
+    {
+      "index": 4,
+      "action": "take orange bell pepper from fridge",
+      "severity": "progress",
+      "dist_before": 8,
+      "dist_after": 7,
+      "off_list": false,
+      "latency_s": 8.15
+    },
+    {
+      "index": 5,
+      "action": "cook orange bell pepper with stove",
+      "severity": "progress",
+      "dist_before": 7,
+      "dist_after": 6,
+      "off_list": false,
+      "latency_s": 19.8
+    },
+    {
+      "index": 6,
+      "action": "cook yellow apple with stove",
+      "severity": "progress",
+      "dist_before": 6,
+      "dist_after": 5,
+      "off_list": false,
+      "latency_s": 7.91
+    },
+    {
+      "index": 7,
+      "action": "prepare meal",
+      "severity": "free",
+      "dist_before": 5,
+      "dist_after": 5,
+      "off_list": false,
+      "latency_s": 19.13
+    },
+    {
+      "index": 8,
+      "action": "take knife from counter",
+      "severity": "progress",
+      "dist_before": 5,
+      "dist_after": 4,
+      "off_list": false,
+      "latency_s": 25.59
+    },
+    {
+      "index": 9,
+      "action": "dice orange bell pepper with knife",
+      "severity": "progress",
+      "dist_before": 4,
+      "dist_after": 3,
+      "off_list": false,
+      "latency_s": 10.43
+    },
+    {
+      "index": 10,
+      "action": "dice yellow apple with knife",
+      "severity": "progress",
+      "dist_before": 3,
+      "dist_after": 2,
+      "off_list": false,
+      "latency_s": 7.21
+    },
+    {
+      "index": 11,
+      "action": "prepare meal",
+      "severity": "progress",
+      "dist_before": 2,
+      "dist_after": 1,
+      "off_list": false,
+      "latency_s": 10.8
+    },
+    {
+      "index": 12,
+      "action": "eat meal",
+      "severity": "progress",
+      "dist_before": 1,
+      "dist_after": 0,
+      "off_list": false,
+      "latency_s": 6.43
+    }
+  ]
+}

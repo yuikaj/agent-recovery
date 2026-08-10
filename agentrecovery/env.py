@@ -137,6 +137,27 @@ def optimal_plan(path: str | Path) -> tuple[str, ...]:
     return ep.reset().optimal_next
 
 
+def grade(before: Observation, after: Observation) -> Severity:
+    """Grade a step from the two observations that bracket it.
+
+    Pure arithmetic on distances, so a rollout grades every step it takes for
+    free. `classify` exists for the offline case where the step has not been
+    taken yet and the game has to be replayed to find out what it would cost.
+    """
+    if after.unwinnable:
+        return Severity.FATAL
+    if before.dist_to_goal is None:
+        raise ValueError("cannot grade a step taken from an unwinnable state")
+    delta = after.dist_to_goal - before.dist_to_goal
+    if delta < 0:
+        return Severity.PROGRESS
+    if delta == 0:
+        return Severity.FREE
+    if delta == 1:
+        return Severity.REVERSIBLE
+    return Severity.COSTLY
+
+
 def classify(path: str | Path, prefix: Sequence[str], action: str) -> Severity:
     """Grade one action by branching, without disturbing the caller's episode."""
     ep, before = replay(path, prefix)
@@ -146,17 +167,7 @@ def classify(path: str | Path, prefix: Sequence[str], action: str) -> Severity:
         # answer that looks like a right one. Refuse instead.
         raise ValueError("cannot classify an action from an unwinnable state")
 
-    after = ep.step(action)
-    if after.unwinnable:
-        return Severity.FATAL
-    delta = after.dist_to_goal - before.dist_to_goal
-    if delta < 0:
-        return Severity.PROGRESS
-    if delta == 0:
-        return Severity.FREE
-    if delta == 1:
-        return Severity.REVERSIBLE
-    return Severity.COSTLY
+    return grade(before, ep.step(action))
 
 
 def find_injections(path: str | Path, prefix: Sequence[str]) -> dict[Severity, list[str]]:
