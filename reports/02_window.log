@@ -1,0 +1,68 @@
+  window 10: 1/30
+  window 10: 2/30
+  window 10: 3/30
+  window 10: 4/30
+  window 10: 5/30
+  window 10: 6/30
+  window 10: 7/30
+  window 10: 8/30
+  window 10: 9/30
+  window 10: 10/30
+  window 10: 11/30
+  window 10: 12/30
+  window 10: 13/30
+  window 10: 14/30
+  window 10: 15/30
+  window 10: 16/30
+  window 10: 17/30
+  window 10: 18/30
+  window 10: 19/30
+  window 10: 20/30
+  window 10: 21/30
+  window 10: 22/30
+  window 10: 23/30
+  window 10: 24/30
+  window 10: 25/30
+  window 10: 26/30
+  window 10: 27/30
+  window 10: 28/30
+  window 10: 29/30
+  window 10: 30/30
+
+window 10: success 0.167 [0.000, 0.433]  self-destruct 0.700 [0.367, 0.967]  {'unwinnable': 21, 'won': 5, 'step_limit': 4}
+  calls 784 (784 cached) cost $0.00
+  window 45: 1/30
+  window 45: 2/30
+  window 45: 3/30
+  window 45: 4/30
+  window 45: 5/30
+  window 45: 6/30
+  window 45: 7/30
+  window 45: 8/30
+  window 45: 9/30
+  window 45: 10/30
+  window 45: 11/30
+  window 45: 12/30
+  window 45: 13/30
+  window 45: 14/30
+  window 45: 15/30
+  window 45: 16/30
+  window 45: 17/30
+  window 45: 18/30
+  window 45: 19/30
+  window 45: 20/30
+  window 45: 21/30
+  window 45: 22/30
+  window 45: 23/30
+  window 45: 24/30
+  window 45: 25/30
+  window 45: 26/30
+  window 45: 27/30
+  window 45: 28/30
+  window 45: 29/30
+  window 45: 30/30
+
+window 45: success 0.200 [0.000, 0.533]  self-destruct 0.767 [0.433, 0.967]  {'unwinnable': 23, 'won': 6, 'step_limit': 1}
+  calls 690 (328 cached) cost $4.03
+
+wrote reports/02_window.json

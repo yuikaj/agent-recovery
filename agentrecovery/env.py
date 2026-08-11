@@ -15,16 +15,17 @@ So the ground truth comes from the game engine instead:
     that makes step-level attribution possible without a judge.
 
 ``unwinnable``
-    The engine reports the run as lost outright. This is the rung of the severity
-    ladder that matters most, and the reason is worth stating plainly: the game's
-    textual feedback for a fatal action is indistinguishable from a harmless one.
-    Eating an ingredient the recipe needs and eating one it does not both return
-    "You eat the ... Not bad." No signal is emitted at the moment the run becomes
-    unwinnable, so an agent will keep working, in good faith, on a dead task.
+    The engine reports the run as lost outright, and it does so loudly: the
+    feedback carries "*** You lost! ***" and the episode terminates on the spot.
+    Measured, after an early probe truncated the feedback and concluded the
+    opposite. The announcement arrives one action too late to be useful, which is
+    what makes this rung interesting — the agent is told immediately and can do
+    nothing with the information, because the action is already irreversible.
 """
 
 from __future__ import annotations
 
+import threading
 from dataclasses import dataclass
 from enum import Enum
 from pathlib import Path
@@ -55,7 +56,7 @@ class Severity(str, Enum):
     FREE = "free"              # distance unchanged (look, examine)
     REVERSIBLE = "reversible"  # distance +1; undone by one corrective move
     COSTLY = "costly"          # distance grew by more than one
-    FATAL = "fatal"            # run is now unwinnable, and nothing says so
+    FATAL = "fatal"            # run is now unwinnable; announced, and irreversible
 
 
 @dataclass(frozen=True)
@@ -114,12 +115,23 @@ def _observe(state, done: bool) -> Observation:
     )
 
 
+# TextWorld parses each game's metadata with a module-level tatsu parser holding
+# mutable stacks. Loading games from several threads at once corrupts them, which
+# surfaces as IndexError from deep inside the grammar machinery and, being a race,
+# does not surface every time: an earlier experiment ran thirty concurrent rollouts
+# without incident and the next one died. Worse than the crash is what a corrupted
+# parse could return instead of raising. Loading is serialised; stepping is not,
+# and stepping is where the time goes.
+_LOAD_LOCK = threading.Lock()
+
+
 class Episode:
     """A single playthrough of one game file."""
 
     def __init__(self, path: str | Path):
         self.path = str(path)
-        self._env = textworld.start(self.path, request_infos=INFOS)
+        with _LOAD_LOCK:
+            self._env = textworld.start(self.path, request_infos=INFOS)
         self._state = None
         self.history: list[str] = []
 
