@@ -70,6 +70,7 @@ class Observation:
     inventory: str
     intermediate_reward: int
     score: int
+    max_score: int
     moves: int
     won: bool
     unwinnable: bool
@@ -108,6 +109,7 @@ def _observe(state, done: bool) -> Observation:
         inventory=state.inventory or "",
         intermediate_reward=int(state.intermediate_reward or 0),
         score=int(state.score or 0),
+        max_score=int(state.max_score or 0),
         moves=int(state.moves or 0),
         won=bool(state.won),
         unwinnable=unwinnable,

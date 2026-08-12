@@ -1,0 +1,29 @@
+  seed  11: optimal 19 moves  [1/24]
+  seed  12: optimal 16 moves  [2/24]
+  seed  13: optimal 26 moves  [3/24]
+  seed  14: optimal 22 moves  [4/24]
+  seed  15: optimal 19 moves  [5/24]
+  seed  16: optimal 26 moves  [6/24]
+  seed  17: optimal 33 moves  [7/24]
+  seed  18: optimal 19 moves  [8/24]
+  seed  19: optimal 19 moves  [9/24]
+  seed  20: optimal 16 moves  [10/24]
+  seed  21: optimal 14 moves  [11/24]
+  seed  22: optimal 17 moves  [12/24]
+  seed  23: optimal 29 moves  [13/24]
+  seed  24: optimal 27 moves  [14/24]
+  seed  25: optimal 24 moves  [15/24]
+  seed  26: optimal 18 moves  [16/24]
+  seed  27: optimal 32 moves  [17/24]
+  seed  28: optimal 14 moves  [18/24]
+  seed  29: optimal 19 moves  [19/24]
+  seed  30: optimal 20 moves  [20/24]
+  seed  31: optimal 22 moves  [21/24]
+  seed  32: optimal 23 moves  [22/24]
+  seed  33: optimal 24 moves  [23/24]
+  seed  34: optimal 24 moves  [24/24]
+
+kept 24 games, seeds 11-34
+optimal plan length: min 14  median 22  max 33
+rejected: {}
+wrote games/manifest.json
