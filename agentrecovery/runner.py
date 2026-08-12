@@ -73,7 +73,7 @@ class ModelRunner:
         config: ModelConfig | None = None,
         neutral_cwd: str | Path | None = None,
         timeout: int = 120,
-        retries: int = 3,
+        retries: int = 5,
     ):
         self.config = config or ModelConfig()
         self.cache_dir = Path(cache_dir) / self.config.fingerprint()
@@ -113,7 +113,12 @@ class ModelRunner:
         elapsed = time.monotonic() - started
 
         if proc.returncode != 0:
-            return "", 0.0, elapsed, f"exit {proc.returncode}: {proc.stderr[-200:]}"
+            # Both streams, because the CLI does not reliably use stderr: the first
+            # batch of failures here recorded "exit 1: " with nothing after it, and
+            # the diagnosis had to come from *when* they happened rather than from
+            # what they said.
+            detail = (proc.stderr.strip() or proc.stdout.strip())[-300:]
+            return "", 0.0, elapsed, f"exit {proc.returncode}: {detail}"
         try:
             payload = json.loads(proc.stdout)
         except json.JSONDecodeError:
@@ -151,7 +156,11 @@ class ModelRunner:
             if err is None:
                 break
             if attempt + 1 < self.retries:
-                time.sleep(2.0 * (attempt + 1))
+                # Exponential, not linear. The failures this replaces arrived in a
+                # burst at the tail of a long run and on consecutive games, which
+                # is what a rate limit looks like rather than a flaky process; a
+                # few seconds of backoff never outlives one.
+                time.sleep(min(60.0, 4.0 * 2 ** attempt))
         # Errors are deliberately not cached: a timeout should be retried on the
         # next run, not frozen into the dataset as a permanent non-answer.
         if err is None:

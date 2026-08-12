@@ -2,3 +2,5 @@
 {"experiment": "01_noise_floor", "calls": 784, "cached": 318, "live": 466, "cost_usd": 3.2756}
 {"experiment": "02_window_10", "calls": 784, "cached": 784, "live": 0, "cost_usd": 0.0}
 {"experiment": "02_window_45", "calls": 690, "cached": 328, "live": 362, "cost_usd": 4.0318}
+{"experiment": "04_baseline", "calls": 2824, "cached": 784, "live": 2040, "cost_usd": 13.647}
+{"experiment": "04_baseline", "calls": 2989, "cached": 2824, "live": 165, "cost_usd": 1.3139}

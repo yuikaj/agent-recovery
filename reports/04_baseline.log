@@ -2,3 +2,24 @@ suite: 24 games, optimal 14-33 moves
   10/120 rollouts
   20/120 rollouts
   30/120 rollouts
+  40/120 rollouts
+  50/120 rollouts
+  60/120 rollouts
+  70/120 rollouts
+  80/120 rollouts
+  90/120 rollouts
+  100/120 rollouts
+  110/120 rollouts
+  120/120 rollouts
+
+success        0.125 [0.042, 0.225]
+self-destruct  0.717 [0.608, 0.825]   (n=24 games x 5)
+outcomes: {'unwinnable': 86, 'won': 15, 'step_limit': 19}
+
+agent's own steps: {'progress': 1777, 'free': 409, 'reversible': 683, 'fatal': 86, 'costly': 34}
+  non-progress share: 0.405
+  fatal verbs: {'cook': 80, 'eat': 5, 'slice': 1}
+  fatal step at fraction of optimal plan: median 0.85
+
+calls 2989 (2824 cached)  cost $1.31
+wrote reports/04_baseline.json
