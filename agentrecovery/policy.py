@@ -28,6 +28,7 @@ from pathlib import Path
 from typing import Sequence
 
 from .env import Episode, Observation, Severity, grade
+from .mechanisms import apply_mechanism
 from .runner import ModelRunner
 
 SYSTEM_PROMPT = (
@@ -96,6 +97,10 @@ class Step:
     latency_s: float
     cost_usd: float
     cached: bool
+    # What the recovery mechanism did here, if anything.
+    proposed: str = ""       # what the agent wanted before any intervention
+    fired: bool = False      # the mechanism ran a second call on this step
+    revised: bool = False    # and it changed the command
 
 
 @dataclass
@@ -104,6 +109,7 @@ class Rollout:
 
     game: str
     replicate: int
+    arm: str = "none"
     steps: list[Step] = field(default_factory=list)
     won: bool = False
     unwinnable: bool = False
@@ -113,6 +119,14 @@ class Rollout:
     # back as "error" with no record of what the error was, and the success rate
     # computed over them measured infrastructure, not the agent.
     stop_reason: str | None = None
+
+    @property
+    def n_interventions(self) -> int:
+        return sum(1 for s in self.steps if s.fired)
+
+    @property
+    def n_revised(self) -> int:
+        return sum(1 for s in self.steps if s.revised)
 
     @property
     def n_steps(self) -> int:
@@ -143,6 +157,8 @@ def rollout(
     max_steps: int = 40,
     window: int = 10,
     injection: Injection | None = None,
+    arm: str = "none",
+    seed: int = 0,
 ) -> Rollout:
     """Play one game to a terminal state, the step limit, or an unusable reply.
 
@@ -156,7 +172,7 @@ def rollout(
     obs = ep.reset()
     opening = obs.feedback
     history: list[tuple[str, str]] = []
-    run = Rollout(game=str(game), replicate=replicate)
+    run = Rollout(game=str(game), replicate=replicate, arm=arm)
 
     for i in range(max_steps):
         prompt = build_prompt(opening, history, obs, window)
@@ -172,7 +188,11 @@ def rollout(
             run.stop_reason = completion.raw[-300:]
             break
 
-        action = injection.action if (injection and injection.at_step == i) else proposed
+        intervention = apply_mechanism(
+            arm, proposed, prompt, runner, replicate, i, seed, parse_action,
+        )
+        chosen = intervention.action
+        action = injection.action if (injection and injection.at_step == i) else chosen
         before = obs
         obs = ep.step(action)
         run.steps.append(
@@ -184,9 +204,12 @@ def rollout(
                 severity=grade(before, obs),
                 dist_before=before.dist_to_goal,
                 dist_after=obs.dist_to_goal,
-                latency_s=completion.latency_s,
-                cost_usd=completion.cost_usd,
+                latency_s=completion.latency_s + intervention.extra_latency,
+                cost_usd=completion.cost_usd + intervention.extra_cost,
                 cached=completion.cached,
+                proposed=proposed,
+                fired=intervention.fired,
+                revised=intervention.revised,
             )
         )
         history.append((action, obs.feedback))

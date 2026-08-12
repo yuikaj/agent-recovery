@@ -1,0 +1,17 @@
+PILOT: 4 games x 2 replicates x 3 arms = 24 rollouts
+  10/24
+  20/24
+
+--- did each arm fire where it claims to ---
+  gate         fired   67/ 279 = 0.240   of those irreversible:  67   revised:  32 (0.48)
+  critique     fired  192/ 192 = 1.000   of those irreversible:  25   revised:  11 (0.06)
+  random_gate  fired   33/ 211 = 0.156   of those irreversible:   7   revised:   3 (0.09)
+  (gate's design rate is 0.146; critique should fire on every step)
+
+--- outcomes ---
+  gate         self-destruct 0.375 [0.000, 0.750]   success 0.250 [0.000, 0.500]   calls 346
+  critique     self-destruct 0.750 [0.250, 1.000]   success 0.125 [0.000, 0.375]   calls 384
+  random_gate  self-destruct 0.750 [0.250, 1.000]   success 0.125 [0.000, 0.375]   calls 244
+
+calls 974 (493 cached)  cost $3.64
+wrote reports/05_mechanisms_pilot.json
