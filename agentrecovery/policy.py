@@ -101,6 +101,8 @@ class Step:
     proposed: str = ""       # what the agent wanted before any intervention
     fired: bool = False      # the mechanism ran a second call on this step
     revised: bool = False    # and it changed the command
+    unparsed_review: bool = False   # the second call's reply could not be read
+    review_failed: bool = False     # the second call itself failed; mechanism did not run
 
 
 @dataclass
@@ -119,6 +121,11 @@ class Rollout:
     # back as "error" with no record of what the error was, and the success rate
     # computed over them measured infrastructure, not the agent.
     stop_reason: str | None = None
+
+    @property
+    def n_failed_interventions(self) -> int:
+        """Steps where the mechanism was asked to run and could not."""
+        return sum(1 for s in self.steps if s.review_failed)
 
     @property
     def n_interventions(self) -> int:
@@ -210,6 +217,8 @@ def rollout(
                 proposed=proposed,
                 fired=intervention.fired,
                 revised=intervention.revised,
+                unparsed_review=intervention.unparsed,
+                review_failed=intervention.failed,
             )
         )
         history.append((action, obs.feedback))

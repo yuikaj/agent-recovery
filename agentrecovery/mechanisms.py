@@ -98,6 +98,17 @@ class Intervention:
     action: str
     fired: bool = False
     revised: bool = False
+    # Whether the follow-up reply could be read at all. Without this, a mechanism
+    # whose replies stopped parsing is indistinguishable from one the agent simply
+    # agreed with: both show up as "fired, did not revise".
+    unparsed: bool = False
+    # The intervention's own call failed, so the mechanism did not actually run on
+    # this step. Recorded, because the alternative is fatal to the experiment: a
+    # mechanism disabled by infrastructure looks exactly like a mechanism the agent
+    # agreed with, and both were being written down as "fired, did not revise".
+    # That biases every arm's measured effect toward zero, and the arm hit hardest
+    # by failures is biased most.
+    failed: bool = False
     extra_calls: int = 0
     extra_cost: float = 0.0
     extra_latency: float = 0.0
@@ -141,10 +152,13 @@ def apply_mechanism(
     follow_up = f"{step_prompt}\n\n---\n\n{template.format(action=proposed)}"
     completion = runner.complete(follow_up, replicate=replicate)
     if completion.error:
-        # A failed review leaves the original proposal standing rather than
-        # aborting the rollout: the mechanism is what is under test, and losing
-        # the whole trajectory to one transient failure would bias the arm.
-        return Intervention(action=proposed, fired=True, extra_calls=1,
+        # The proposal stands, because there is nothing else to fall back to, but
+        # the step is marked so analysis can drop the rollout instead of counting
+        # a mechanism that never ran as a mechanism that changed nothing. The first
+        # full matrix was measured without this: usage-limit failures silently
+        # disabled the gate on roughly half its firings, and its revision rate was
+        # recorded as 0.11 against a true 0.51 recovered from cache afterwards.
+        return Intervention(action=proposed, fired=True, failed=True, extra_calls=1,
                             extra_latency=completion.latency_s)
 
     revised = parse(completion.raw)
@@ -153,6 +167,7 @@ def apply_mechanism(
         action=final,
         fired=True,
         revised=final != proposed,
+        unparsed=revised is None,
         extra_calls=1,
         extra_cost=completion.cost_usd,
         extra_latency=completion.latency_s,

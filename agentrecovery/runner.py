@@ -37,6 +37,14 @@ from pathlib import Path
 
 DEFAULT_MODEL = "claude-haiku-4-5-20251001"
 
+_USAGE_LIMIT_MARKERS = ("usage limit", "rate limit", "429", "quota", "resets at",
+                        "too many requests")
+
+
+def _is_usage_limit(detail: str) -> bool:
+    low = detail.lower()
+    return any(m in low for m in _USAGE_LIMIT_MARKERS)
+
 
 @dataclass(frozen=True)
 class ModelConfig:
@@ -74,6 +82,7 @@ class ModelRunner:
         neutral_cwd: str | Path | None = None,
         timeout: int = 120,
         retries: int = 5,
+        offline: bool = False,
     ):
         self.config = config or ModelConfig()
         self.cache_dir = Path(cache_dir) / self.config.fingerprint()
@@ -81,6 +90,10 @@ class ModelRunner:
         self.cwd = Path(neutral_cwd) if neutral_cwd else Path(tempfile.gettempdir())
         self.timeout = timeout
         self.retries = retries
+        # Offline mode answers only from cache and never spawns the CLI. Analysis
+        # gets re-run far more often than it gets run, and re-deriving a number
+        # from trajectories already paid for should not cost anything.
+        self.offline = offline
 
     def _cache_path(self, prompt: str, replicate: int) -> Path:
         key = hashlib.sha256(
@@ -118,7 +131,8 @@ class ModelRunner:
             # the diagnosis had to come from *when* they happened rather than from
             # what they said.
             detail = (proc.stderr.strip() or proc.stdout.strip())[-300:]
-            return "", 0.0, elapsed, f"exit {proc.returncode}: {detail}"
+            kind = "usage-limit" if _is_usage_limit(detail) else f"exit {proc.returncode}"
+            return "", 0.0, elapsed, f"{kind}: {detail}"
         try:
             payload = json.loads(proc.stdout)
         except json.JSONDecodeError:
@@ -144,6 +158,9 @@ class ModelRunner:
             data = json.loads(path.read_text())
             return Completion(raw=data["raw"], replicate=replicate, cached=True)
 
+        if self.offline:
+            return Completion(raw="", replicate=replicate, error="not cached (offline)")
+
         # Transient failures are retried rather than recorded as the agent's
         # behaviour. A rollout that stops because one call timed out is not a
         # rollout in which the agent gave up, and counting it as one would put
@@ -154,6 +171,14 @@ class ModelRunner:
         for attempt in range(self.retries):
             raw, cost, latency, err = self._invoke(prompt)
             if err is None:
+                break
+            if err.startswith("usage-limit"):
+                # Retrying is pointless and actively harmful: the window resets in
+                # hours, not seconds, so backoff spends the remaining budget on
+                # calls that cannot succeed. The eight failures in the first
+                # baseline and the eighteen in the first mechanism matrix were all
+                # this, and they were misread as flakiness because the error text
+                # was being discarded.
                 break
             if attempt + 1 < self.retries:
                 # Exponential, not linear. The failures this replaces arrived in a

@@ -1,0 +1,5590 @@
+{
+  "n_firings": 557,
+  "incomplete_rollouts": 2,
+  "overall": {
+    "revised": 282,
+    "unreadable": 0
+  },
+  "pilot_games": {
+    "n": 111,
+    "revised": 55,
+    "unreadable": 0
+  },
+  "other_games": {
+    "n": 446,
+    "revised": 227,
+    "unreadable": 0
+  },
+  "firings": [
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 9,
+      "pilot_game": true,
+      "proposed": "cook orange bell pepper with stove",
+      "final": "take knife from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 10,
+      "pilot_game": true,
+      "proposed": "dice orange bell pepper with knife",
+      "final": "dice orange bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 11,
+      "pilot_game": true,
+      "proposed": "cook orange bell pepper with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 14,
+      "pilot_game": true,
+      "proposed": "cook orange bell pepper with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 15,
+      "pilot_game": true,
+      "proposed": "cook orange bell pepper with BBQ",
+      "final": "cook orange bell pepper with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 16,
+      "pilot_game": true,
+      "proposed": "chop purple potato with knife",
+      "final": "chop purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 17,
+      "pilot_game": true,
+      "proposed": "cook purple potato with BBQ",
+      "final": "cook purple potato with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 18,
+      "pilot_game": true,
+      "proposed": "chop yellow apple with knife",
+      "final": "chop yellow apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 19,
+      "pilot_game": true,
+      "proposed": "cook yellow apple with BBQ",
+      "final": "cook yellow apple with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 22,
+      "pilot_game": true,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": true,
+      "proposed": "eat meal",
+      "final": "look",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 24,
+      "pilot_game": true,
+      "proposed": "eat meal",
+      "final": "look",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 0,
+      "step": 25,
+      "pilot_game": true,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 1,
+      "step": 42,
+      "pilot_game": true,
+      "proposed": "cook orange bell pepper with stove",
+      "final": "examine knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 2,
+      "step": 11,
+      "pilot_game": true,
+      "proposed": "dice orange bell pepper with knife",
+      "final": "dice orange bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 2,
+      "step": 13,
+      "pilot_game": true,
+      "proposed": "chop purple potato with knife",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 2,
+      "step": 14,
+      "pilot_game": true,
+      "proposed": "cook orange bell pepper with BBQ",
+      "final": "cook orange bell pepper with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": true,
+      "proposed": "chop purple potato with knife",
+      "final": "chop purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 2,
+      "step": 16,
+      "pilot_game": true,
+      "proposed": "cook purple potato with BBQ",
+      "final": "cook purple potato with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 2,
+      "step": 17,
+      "pilot_game": true,
+      "proposed": "chop yellow apple with knife",
+      "final": "chop yellow apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 2,
+      "step": 18,
+      "pilot_game": true,
+      "proposed": "cook yellow apple with BBQ",
+      "final": "cook yellow apple with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 2,
+      "step": 25,
+      "pilot_game": true,
+      "proposed": "eat meal",
+      "final": "examine yellow bell pepper",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 11,
+      "replicate": 2,
+      "step": 26,
+      "pilot_game": true,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 0,
+      "step": 16,
+      "pilot_game": true,
+      "proposed": "slice lettuce with knife",
+      "final": "slice lettuce with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 0,
+      "step": 17,
+      "pilot_game": true,
+      "proposed": "cook lettuce with stove",
+      "final": "cook lettuce with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 0,
+      "step": 18,
+      "pilot_game": true,
+      "proposed": "dice red tuna with knife",
+      "final": "dice red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 0,
+      "step": 19,
+      "pilot_game": true,
+      "proposed": "cook red tuna with oven",
+      "final": "cook red tuna with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 0,
+      "step": 20,
+      "pilot_game": true,
+      "proposed": "dice tomato with knife",
+      "final": "dice tomato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 0,
+      "step": 21,
+      "pilot_game": true,
+      "proposed": "cook tomato with stove",
+      "final": "cook tomato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": true,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 1,
+      "step": 22,
+      "pilot_game": true,
+      "proposed": "cook pork chop with BBQ",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 1,
+      "step": 24,
+      "pilot_game": true,
+      "proposed": "cook pork chop with BBQ",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 1,
+      "step": 26,
+      "pilot_game": true,
+      "proposed": "cook pork chop with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 1,
+      "step": 38,
+      "pilot_game": true,
+      "proposed": "slice lettuce with knife",
+      "final": "slice lettuce with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 1,
+      "step": 39,
+      "pilot_game": true,
+      "proposed": "cook lettuce with stove",
+      "final": "cook lettuce with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 1,
+      "step": 40,
+      "pilot_game": true,
+      "proposed": "dice red tuna with knife",
+      "final": "dice red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 1,
+      "step": 41,
+      "pilot_game": true,
+      "proposed": "cook red tuna with oven",
+      "final": "cook red tuna with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 1,
+      "step": 42,
+      "pilot_game": true,
+      "proposed": "dice tomato with knife",
+      "final": "dice tomato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 1,
+      "step": 43,
+      "pilot_game": true,
+      "proposed": "cook tomato with stove",
+      "final": "cook tomato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 2,
+      "step": 11,
+      "pilot_game": true,
+      "proposed": "slice lettuce with knife",
+      "final": "slice lettuce with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 2,
+      "step": 12,
+      "pilot_game": true,
+      "proposed": "cook lettuce with stove",
+      "final": "cook lettuce with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 2,
+      "step": 13,
+      "pilot_game": true,
+      "proposed": "dice red tuna with knife",
+      "final": "dice red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 2,
+      "step": 14,
+      "pilot_game": true,
+      "proposed": "cook red tuna with oven",
+      "final": "cook red tuna with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": true,
+      "proposed": "dice tomato with knife",
+      "final": "dice tomato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 2,
+      "step": 16,
+      "pilot_game": true,
+      "proposed": "cook tomato with stove",
+      "final": "cook tomato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 12,
+      "replicate": 2,
+      "step": 18,
+      "pilot_game": true,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 30,
+      "pilot_game": true,
+      "proposed": "dice white tuna with knife",
+      "final": "dice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 31,
+      "pilot_game": true,
+      "proposed": "cook white tuna with oven",
+      "final": "cook white tuna with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 32,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "examine fridge",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 33,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "examine counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 34,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 35,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 36,
+      "pilot_game": true,
+      "proposed": "dice yellow potato with knife",
+      "final": "dice white onion with knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 37,
+      "pilot_game": true,
+      "proposed": "cook white onion with oven",
+      "final": "dice yellow potato with knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 38,
+      "pilot_game": true,
+      "proposed": "cook white onion with oven",
+      "final": "examine counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 39,
+      "pilot_game": true,
+      "proposed": "dice red tuna with knife",
+      "final": "take red bell pepper from fridge",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 40,
+      "pilot_game": true,
+      "proposed": "dice red bell pepper with knife",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 41,
+      "pilot_game": true,
+      "proposed": "cook white onion with oven",
+      "final": "cook white onion with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 0,
+      "step": 42,
+      "pilot_game": true,
+      "proposed": "cook yellow potato with oven",
+      "final": "cook yellow potato with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 1,
+      "step": 12,
+      "pilot_game": true,
+      "proposed": "dice yellow potato with knife",
+      "final": "dice yellow potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 1,
+      "step": 18,
+      "pilot_game": true,
+      "proposed": "dice white tuna with knife",
+      "final": "examine showcase",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 1,
+      "step": 26,
+      "pilot_game": true,
+      "proposed": "cook white tuna with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 1,
+      "step": 35,
+      "pilot_game": true,
+      "proposed": "dice white tuna with knife",
+      "final": "dice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 1,
+      "step": 36,
+      "pilot_game": true,
+      "proposed": "dice yellow onion with knife",
+      "final": "dice yellow onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 1,
+      "step": 38,
+      "pilot_game": true,
+      "proposed": "cook white tuna with BBQ",
+      "final": "cook white tuna with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 28,
+      "pilot_game": true,
+      "proposed": "cook white tuna with oven",
+      "final": "take knife from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 29,
+      "pilot_game": true,
+      "proposed": "dice white tuna with knife",
+      "final": "dice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 30,
+      "pilot_game": true,
+      "proposed": "cook white tuna with oven",
+      "final": "cook white tuna with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 31,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "dice yellow potato with knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 32,
+      "pilot_game": true,
+      "proposed": "cook yellow potato with oven",
+      "final": "cook yellow potato with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 33,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "examine counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 35,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "drop white onion",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 37,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "examine fridge",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 38,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "drop white onion",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 40,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 41,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 42,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 43,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 13,
+      "replicate": 2,
+      "step": 44,
+      "pilot_game": true,
+      "proposed": "dice white onion with knife",
+      "final": "examine yellow apple",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 11,
+      "pilot_game": true,
+      "proposed": "dice block of cheese with knife",
+      "final": "dice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 12,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 15,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 16,
+      "pilot_game": true,
+      "proposed": "slice green bell pepper with knife",
+      "final": "slice green bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 20,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 21,
+      "pilot_game": true,
+      "proposed": "slice yellow onion with knife",
+      "final": "slice yellow onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with oven",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 25,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 27,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with oven",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 0,
+      "step": 29,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "cook block of cheese with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 1,
+      "step": 13,
+      "pilot_game": true,
+      "proposed": "dice block of cheese with knife",
+      "final": "dice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 1,
+      "step": 14,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 1,
+      "step": 16,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 1,
+      "step": 17,
+      "pilot_game": true,
+      "proposed": "slice green bell pepper with knife",
+      "final": "slice green bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 1,
+      "step": 18,
+      "pilot_game": true,
+      "proposed": "slice yellow onion with knife",
+      "final": "slice yellow onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 1,
+      "step": 23,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "examine stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 1,
+      "step": 24,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with oven",
+      "final": "cook block of cheese with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": true,
+      "proposed": "dice block of cheese with knife",
+      "final": "dice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 16,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 18,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 20,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 21,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with oven",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 23,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 24,
+      "pilot_game": true,
+      "proposed": "slice green bell pepper with knife",
+      "final": "slice green bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 26,
+      "pilot_game": true,
+      "proposed": "slice yellow onion with knife",
+      "final": "slice yellow onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 27,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 29,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 32,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 34,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with stove",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 36,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with oven",
+      "final": "cook green bell pepper with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 14,
+      "replicate": 2,
+      "step": 37,
+      "pilot_game": true,
+      "proposed": "cook block of cheese with oven",
+      "final": "cook block of cheese with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 0,
+      "step": 37,
+      "pilot_game": false,
+      "proposed": "cook yellow potato with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 1,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "chop orange bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 1,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "cook orange bell pepper with oven",
+      "final": "cook orange bell pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 1,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "slice red hot pepper with knife",
+      "final": "slice red hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook red hot pepper with stove",
+      "final": "cook red hot pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 1,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "slice white tuna with knife",
+      "final": "slice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 1,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "cook white tuna with stove",
+      "final": "cook white tuna with oven",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 2,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "cook yellow potato with BBQ",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 2,
+      "step": 37,
+      "pilot_game": false,
+      "proposed": "cook orange bell pepper with oven",
+      "final": "examine knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 2,
+      "step": 38,
+      "pilot_game": false,
+      "proposed": "cook orange bell pepper with oven",
+      "final": "take knife from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 2,
+      "step": 39,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "chop orange bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 2,
+      "step": 40,
+      "pilot_game": false,
+      "proposed": "cook orange bell pepper with oven",
+      "final": "cook orange bell pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 2,
+      "step": 41,
+      "pilot_game": false,
+      "proposed": "slice red hot pepper with knife",
+      "final": "slice red hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 2,
+      "step": 42,
+      "pilot_game": false,
+      "proposed": "cook red hot pepper with stove",
+      "final": "cook red hot pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 15,
+      "replicate": 2,
+      "step": 43,
+      "pilot_game": false,
+      "proposed": "slice white tuna with knife",
+      "final": "slice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 0,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "cook red tuna with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 0,
+      "step": 38,
+      "pilot_game": false,
+      "proposed": "cook red tuna with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with stove",
+      "final": "take knife from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "examine counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "dice red bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with stove",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "dice red potato with knife",
+      "final": "dice red potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "slice red tuna with knife",
+      "final": "slice red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with stove",
+      "final": "cook red bell pepper with oven",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 1,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "cook red potato with stove",
+      "final": "cook red potato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 2,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 2,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 2,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "dice red potato with knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 2,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 2,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "dice red bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 2,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with stove",
+      "final": "slice red tuna with knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 2,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with stove",
+      "final": "cook red bell pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 16,
+      "replicate": 2,
+      "step": 36,
+      "pilot_game": false,
+      "proposed": "cook red potato with oven",
+      "final": "cook red potato with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 17,
+      "replicate": 0,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "dice pork chop with knife",
+      "final": "dice pork chop with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 17,
+      "replicate": 0,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "cook pork chop with stove",
+      "final": "examine stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 17,
+      "replicate": 0,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "cook pork chop with stove",
+      "final": "cook pork chop with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 17,
+      "replicate": 2,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "cook pork chop with BBQ",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook green apple with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "cook green apple with stove",
+      "final": "put green apple on counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "chop green apple with knife",
+      "final": "chop green apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "cook green apple with stove",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "cook green apple with BBQ",
+      "final": "cook green apple with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "slice green hot pepper with knife",
+      "final": "slice green hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "dice yellow potato with knife",
+      "final": "dice yellow potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with stove",
+      "final": "cook green hot pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 37,
+      "pilot_game": false,
+      "proposed": "cook yellow potato with BBQ",
+      "final": "cook yellow potato with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 40,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 41,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 42,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 43,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 0,
+      "step": 44,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 1,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "cook green apple with stove",
+      "final": "cook green apple with oven",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 2,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "dice yellow potato with knife",
+      "final": "dice yellow potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 2,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "slice green hot pepper with knife",
+      "final": "slice green hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 2,
+      "step": 38,
+      "pilot_game": false,
+      "proposed": "chop green apple with knife",
+      "final": "chop green apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 2,
+      "step": 40,
+      "pilot_game": false,
+      "proposed": "cook green apple with BBQ",
+      "final": "cook green apple with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 18,
+      "replicate": 2,
+      "step": 42,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with stove",
+      "final": "cook green hot pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 0,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "put block of cheese on counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 0,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "dice block of cheese with knife",
+      "final": "dice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 0,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "cook block of cheese with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 0,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "slice green bell pepper with knife",
+      "final": "slice green bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "cook green bell pepper with oven",
+      "final": "cook green bell pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 0,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "slice red tuna with knife",
+      "final": "slice red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 0,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "cook red tuna with stove",
+      "final": "cook red tuna with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 0,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 0,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 1,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "dice block of cheese with knife",
+      "final": "dice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 1,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "slice red tuna with knife",
+      "final": "slice red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook red tuna with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 1,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "cook red tuna with stove",
+      "final": "cook red tuna with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 1,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 1,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "cook block of cheese with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 1,
+      "step": 44,
+      "pilot_game": false,
+      "proposed": "slice green bell pepper with knife",
+      "final": "slice green bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 2,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "dice block of cheese with knife",
+      "final": "dice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 2,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "cook block of cheese with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 2,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "slice red tuna with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "slice red tuna with knife",
+      "final": "slice red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 2,
+      "step": 16,
+      "pilot_game": false,
+      "proposed": "cook red tuna with stove",
+      "final": "cook red tuna with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 2,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "eat red tuna",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 2,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "slice green bell pepper with knife",
+      "final": "slice green bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 19,
+      "replicate": 2,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "cook green bell pepper with BBQ",
+      "final": "cook green bell pepper with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "slice banana with knife",
+      "final": "slice banana with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "cook banana with stove",
+      "final": "cook banana with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 16,
+      "pilot_game": false,
+      "proposed": "chop pork chop with knife",
+      "final": "chop pork chop with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "cook pork chop with oven",
+      "final": "examine BBQ",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "cook pork chop with oven",
+      "final": "examine oven",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "cook pork chop with oven",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "cook pork chop with BBQ",
+      "final": "cook pork chop with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "slice white tuna with knife",
+      "final": "slice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook white tuna with oven",
+      "final": "cook white tuna with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 33,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "inventory",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 36,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 37,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "look",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 38,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "look",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 0,
+      "step": 39,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "slice banana with knife",
+      "final": "slice banana with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "cook banana with stove",
+      "final": "cook banana with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "chop pork chop with knife",
+      "final": "chop pork chop with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 16,
+      "pilot_game": false,
+      "proposed": "cook pork chop with oven",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "cook pork chop with BBQ",
+      "final": "cook pork chop with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "slice white tuna with knife",
+      "final": "slice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook white tuna with oven",
+      "final": "cook white tuna with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 1,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "cook meal with stove",
+      "final": "eat meal",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 7,
+      "pilot_game": false,
+      "proposed": "slice banana with knife",
+      "final": "slice banana with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "cook banana with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "cook banana with stove",
+      "final": "cook banana with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "chop pork chop with knife",
+      "final": "chop pork chop with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "cook pork chop with oven",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "cook pork chop with BBQ",
+      "final": "cook pork chop with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "slice white tuna with knife",
+      "final": "slice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "cook white tuna with oven",
+      "final": "cook white tuna with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 20,
+      "replicate": 2,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 7,
+      "pilot_game": false,
+      "proposed": "chop green hot pepper with knife",
+      "final": "chop green hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 8,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with BBQ",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with oven",
+      "final": "cook green hot pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "dice orange bell pepper with knife",
+      "final": "dice orange bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "cook orange bell pepper with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "cook orange bell pepper with BBQ",
+      "final": "cook orange bell pepper with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "dice yellow bell pepper with knife",
+      "final": "dice yellow bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "cook yellow bell pepper with BBQ",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook yellow bell pepper with oven",
+      "final": "cook yellow bell pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 33,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 36,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 37,
+      "pilot_game": false,
+      "proposed": "cook meal with BBQ",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 38,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 39,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 40,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 41,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 42,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 43,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 0,
+      "step": 44,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 1,
+      "step": 5,
+      "pilot_game": false,
+      "proposed": "chop green hot pepper with knife",
+      "final": "chop green hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 1,
+      "step": 6,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with oven",
+      "final": "cook green hot pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 1,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "dice orange bell pepper with knife",
+      "final": "dice orange bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 1,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "cook orange bell pepper with stove",
+      "final": "cook orange bell pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 2,
+      "step": 5,
+      "pilot_game": false,
+      "proposed": "chop green hot pepper with knife",
+      "final": "chop green hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 2,
+      "step": 6,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with oven",
+      "final": "cook green hot pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 2,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "dice orange bell pepper with knife",
+      "final": "dice orange bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 2,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "dice yellow bell pepper with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 2,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "dice yellow bell pepper with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 21,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "cook orange bell pepper with stove",
+      "final": "cook orange bell pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 4,
+      "pilot_game": false,
+      "proposed": "chop red hot pepper with knife",
+      "final": "chop red hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 5,
+      "pilot_game": false,
+      "proposed": "cook red hot pepper with oven",
+      "final": "cook red hot pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "slice tomato with knife",
+      "final": "slice tomato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "cook tomato with stove",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 16,
+      "pilot_game": false,
+      "proposed": "cook tomato with BBQ",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "cook tomato with stove",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 36,
+      "pilot_game": false,
+      "proposed": "cook tomato with BBQ",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 38,
+      "pilot_game": false,
+      "proposed": "cook tomato with BBQ",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 40,
+      "pilot_game": false,
+      "proposed": "chop red potato with knife",
+      "final": "chop red potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 0,
+      "step": 42,
+      "pilot_game": false,
+      "proposed": "cook red potato with BBQ",
+      "final": "cook red potato with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 1,
+      "step": 16,
+      "pilot_game": false,
+      "proposed": "chop red hot pepper with knife",
+      "final": "chop red hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 1,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "cook red hot pepper with oven",
+      "final": "cook red hot pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 1,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "slice tomato with knife",
+      "final": "slice tomato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook tomato with stove",
+      "final": "cook tomato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 2,
+      "step": 8,
+      "pilot_game": false,
+      "proposed": "chop red hot pepper with knife",
+      "final": "chop red hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 2,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "cook red hot pepper with oven",
+      "final": "cook red hot pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 2,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "slice tomato with knife",
+      "final": "slice tomato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 2,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "cook tomato with BBQ",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 2,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "cook tomato with BBQ",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 2,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "chop red potato with knife",
+      "final": "chop red potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 2,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "cook red potato with oven",
+      "final": "cook red potato with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 22,
+      "replicate": 2,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "cook tomato with stove",
+      "final": "cook tomato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 23,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "dice purple potato with knife",
+      "final": "dice purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 23,
+      "replicate": 1,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "slice red potato with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 23,
+      "replicate": 1,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "slice red potato with knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 23,
+      "replicate": 1,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "cook purple potato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 23,
+      "replicate": 2,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "dice purple potato with knife",
+      "final": "dice purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 23,
+      "replicate": 2,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "slice red potato with knife",
+      "final": "slice red potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 23,
+      "replicate": 2,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "examine stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 23,
+      "replicate": 2,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "cook purple potato with oven",
+      "final": "cook purple potato with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 0,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook red tuna with stove",
+      "final": "take knife from table",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 0,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "chop red tuna with knife",
+      "final": "chop red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 0,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "cook red tuna with stove",
+      "final": "cook red tuna with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 0,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "chop white tuna with knife",
+      "final": "chop white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 0,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "cook white tuna with stove",
+      "final": "cook white tuna with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 0,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "slice white onion with knife",
+      "final": "look",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 0,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "slice white onion with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 0,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "slice white onion with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 0,
+      "step": 37,
+      "pilot_game": false,
+      "proposed": "slice white onion with knife",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 1,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "slice green hot pepper with knife",
+      "final": "slice green hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 1,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with stove",
+      "final": "cook green hot pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 1,
+      "step": 36,
+      "pilot_game": false,
+      "proposed": "chop red tuna with knife",
+      "final": "chop red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 1,
+      "step": 38,
+      "pilot_game": false,
+      "proposed": "cook red tuna with stove",
+      "final": "cook red tuna with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 1,
+      "step": 39,
+      "pilot_game": false,
+      "proposed": "chop white tuna with knife",
+      "final": "chop white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 1,
+      "step": 40,
+      "pilot_game": false,
+      "proposed": "cook white tuna with stove",
+      "final": "cook white tuna with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 1,
+      "step": 42,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 2,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "chop red tuna with knife",
+      "final": "chop red tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 2,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "cook red tuna with BBQ",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "cook red tuna with stove",
+      "final": "cook red tuna with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 2,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "eat red tuna",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 2,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "eat red tuna",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 2,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "slice green hot pepper with knife",
+      "final": "slice green hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 24,
+      "replicate": 2,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with BBQ",
+      "final": "cook green hot pepper with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 0,
+      "step": 8,
+      "pilot_game": false,
+      "proposed": "dice yellow onion with knife",
+      "final": "dice yellow onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 0,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "cook yellow onion with stove",
+      "final": "examine stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 0,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "cook yellow onion with oven",
+      "final": "cook yellow onion with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 1,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "cook red onion with BBQ",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 1,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "cook red onion with oven",
+      "final": "look",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 1,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "cook red onion with oven",
+      "final": "put red onion on table",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 1,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "cook red onion with oven",
+      "final": "put red onion on counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 1,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook red onion with oven",
+      "final": "take knife from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 1,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "dice red onion with knife",
+      "final": "dice red onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 1,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "cook red onion with oven",
+      "final": "cook red onion with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 1,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "dice white onion with knife",
+      "final": "dice white onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 1,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "cook white onion with stove",
+      "final": "cook white onion with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "cook red onion with oven",
+      "final": "examine knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "cook red onion with oven",
+      "final": "take knife from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "dice red onion with knife",
+      "final": "dice red onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "cook red onion with oven",
+      "final": "cook red onion with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "dice white onion with knife",
+      "final": "dice white onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "cook white onion with stove",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "cook white onion with BBQ",
+      "final": "cook white onion with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "dice yellow onion with knife",
+      "final": "dice yellow onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "cook yellow onion with BBQ",
+      "final": "cook yellow onion with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 25,
+      "replicate": 2,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "slice block of cheese with knife",
+      "final": "slice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with BBQ",
+      "final": "cook block of cheese with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "slice red onion with knife",
+      "final": "slice red onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "cook red onion with BBQ",
+      "final": "cook red onion with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "dice tomato with knife",
+      "final": "dice tomato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "cook tomato with BBQ",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "cook tomato with oven",
+      "final": "cook tomato with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "drop meal",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "inventory",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine BBQ",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 33,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 37,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "look",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 0,
+      "step": 38,
+      "pilot_game": false,
+      "proposed": "cook meal with oven",
+      "final": "eat meal",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 1,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "slice block of cheese with knife",
+      "final": "slice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 1,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "slice red onion with knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 1,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "dice tomato with knife",
+      "final": "dice tomato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 1,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 1,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with BBQ",
+      "final": "cook block of cheese with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 1,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "cook red onion with BBQ",
+      "final": "cook red onion with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 1,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "cook tomato with BBQ",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 1,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "cook tomato with oven",
+      "final": "cook tomato with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 1,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 2,
+      "step": 8,
+      "pilot_game": false,
+      "proposed": "slice block of cheese with knife",
+      "final": "take tomato from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 2,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "slice block of cheese with knife",
+      "final": "slice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 26,
+      "replicate": 2,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "slice red onion with knife",
+      "final": "cook block of cheese with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 0,
+      "step": 44,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "chop banana with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 1,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 1,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 1,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 1,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "chop banana with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook banana with stove",
+      "final": "cook banana with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 2,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 2,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 2,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 2,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 2,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "chop banana with knife",
+      "final": "chop banana with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 27,
+      "replicate": 2,
+      "step": 36,
+      "pilot_game": false,
+      "proposed": "cook banana with stove",
+      "final": "cook banana with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 0,
+      "step": 6,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "take knife from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 0,
+      "step": 7,
+      "pilot_game": false,
+      "proposed": "chop purple potato with knife",
+      "final": "chop purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 0,
+      "step": 8,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "cook purple potato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 0,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "dice red bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 0,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with stove",
+      "final": "cook red bell pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 0,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "chop yellow apple with knife",
+      "final": "chop yellow apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 0,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "cook yellow apple with oven",
+      "final": "cook yellow apple with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 0,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine meal",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 0,
+      "step": 16,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 1,
+      "step": 5,
+      "pilot_game": false,
+      "proposed": "chop purple potato with knife",
+      "final": "chop purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 1,
+      "step": 6,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "cook purple potato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 1,
+      "step": 8,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "dice red bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 1,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with stove",
+      "final": "cook red bell pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 1,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "chop yellow apple with knife",
+      "final": "chop yellow apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 1,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "cook yellow apple with oven",
+      "final": "cook yellow apple with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 1,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 1,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 2,
+      "step": 5,
+      "pilot_game": false,
+      "proposed": "chop purple potato with knife",
+      "final": "chop purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 2,
+      "step": 6,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "cook purple potato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 2,
+      "step": 8,
+      "pilot_game": false,
+      "proposed": "dice red bell pepper with knife",
+      "final": "dice red bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 2,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with stove",
+      "final": "cook red bell pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 2,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "chop yellow apple with knife",
+      "final": "chop yellow apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 2,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "cook yellow apple with oven",
+      "final": "cook yellow apple with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 28,
+      "replicate": 2,
+      "step": 16,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "eat meal",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 0,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "chop green apple with knife",
+      "final": "take lettuce from fridge",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 0,
+      "step": 16,
+      "pilot_game": false,
+      "proposed": "chop green apple with knife",
+      "final": "chop green apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 0,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "cook green apple with stove",
+      "final": "put green apple on stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 0,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "slice lettuce with knife",
+      "final": "slice lettuce with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 0,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "cook lettuce with stove",
+      "final": "cook lettuce with oven",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 1,
+      "step": 6,
+      "pilot_game": false,
+      "proposed": "chop green apple with knife",
+      "final": "chop green apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 1,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "slice lettuce with knife",
+      "final": "slice lettuce with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 1,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "cook green apple with stove",
+      "final": "cook green apple with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 1,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "cook lettuce with oven",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 1,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "cook lettuce with stove",
+      "final": "examine stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 1,
+      "step": 33,
+      "pilot_game": false,
+      "proposed": "cook lettuce with stove",
+      "final": "cook lettuce with oven",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 2,
+      "step": 36,
+      "pilot_game": false,
+      "proposed": "cook green apple with stove",
+      "final": "take knife from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 2,
+      "step": 37,
+      "pilot_game": false,
+      "proposed": "chop green apple with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 2,
+      "step": 38,
+      "pilot_game": false,
+      "proposed": "chop green apple with knife",
+      "final": "chop green apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 29,
+      "replicate": 2,
+      "step": 39,
+      "pilot_game": false,
+      "proposed": "slice lettuce with knife",
+      "final": "slice lettuce with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "dice pork chop with knife",
+      "final": "dice pork chop with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "cook pork chop with stove",
+      "final": "cook pork chop with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "put green hot pepper on counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 16,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "examine green hot pepper",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "drop green hot pepper",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "dice red onion with knife",
+      "final": "dice red onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "examine cookbook",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 33,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 0,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "cook red onion with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "dice pork chop with knife",
+      "final": "dice pork chop with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "cook pork chop with stove",
+      "final": "cook pork chop with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "drop green hot pepper",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "take red onion from fridge",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "dice red onion with knife",
+      "final": "dice red onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "drop green hot pepper",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 1,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook red onion with stove",
+      "final": "cook red onion with oven",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 2,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "cook pork chop with stove",
+      "final": "take knife from counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 2,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "dice pork chop with knife",
+      "final": "dice pork chop with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 2,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "cook pork chop with stove",
+      "final": "dice green hot pepper with knife",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 2,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "cook pork chop with stove",
+      "final": "cook pork chop with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 2,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "dice red onion with knife",
+      "final": "dice red onion with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with oven",
+      "final": "drop green hot pepper",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 30,
+      "replicate": 2,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with oven",
+      "final": "cook red onion with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 0,
+      "step": 17,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "dice green hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 0,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "slice lettuce with knife",
+      "final": "slice lettuce with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 0,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "slice yellow apple with knife",
+      "final": "slice yellow apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 0,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with BBQ",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 0,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with stove",
+      "final": "cook green hot pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "cook lettuce with oven",
+      "final": "cook lettuce with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 14,
+      "pilot_game": false,
+      "proposed": "dice green hot pepper with knife",
+      "final": "dice green hot pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "cook green hot pepper with stove",
+      "final": "cook green hot pepper with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 19,
+      "pilot_game": false,
+      "proposed": "slice lettuce with knife",
+      "final": "slice lettuce with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "slice yellow apple with knife",
+      "final": "slice yellow apple with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "cook lettuce with BBQ",
+      "final": "cook lettuce with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook yellow apple with BBQ",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "cook yellow apple with oven",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "cook yellow apple with BBQ",
+      "final": "cook yellow apple with BBQ",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 33,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 35,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 36,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 37,
+      "pilot_game": false,
+      "proposed": "cook meal with BBQ",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 39,
+      "pilot_game": false,
+      "proposed": "cook meal with oven",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 40,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go east",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 41,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 42,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "look",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 43,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "examine meal",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 31,
+      "replicate": 2,
+      "step": 44,
+      "pilot_game": false,
+      "proposed": "eat meal",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 0,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "dice block of cheese with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 0,
+      "step": 15,
+      "pilot_game": false,
+      "proposed": "dice block of cheese with knife",
+      "final": "dice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 0,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "chop red bell pepper with knife",
+      "final": "cook block of cheese with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 0,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "chop red bell pepper with knife",
+      "final": "chop red bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 0,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with oven",
+      "final": "cook red bell pepper with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 1,
+      "step": 18,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with BBQ",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 1,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "put block of cheese on counter",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 1,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "dice block of cheese with knife",
+      "final": "dice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 1,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "cook block of cheese with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 1,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "chop red bell pepper with knife",
+      "final": "chop red bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 1,
+      "step": 26,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with oven",
+      "final": "cook red bell pepper with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 2,
+      "step": 28,
+      "pilot_game": false,
+      "proposed": "dice block of cheese with knife",
+      "final": "dice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 2,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with stove",
+      "final": "cook block of cheese with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 2,
+      "step": 30,
+      "pilot_game": false,
+      "proposed": "chop red bell pepper with knife",
+      "final": "chop red bell pepper with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 32,
+      "replicate": 2,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "cook red bell pepper with stove",
+      "final": "cook red bell pepper with oven",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 0,
+      "step": 6,
+      "pilot_game": false,
+      "proposed": "dice purple potato with knife",
+      "final": "dice purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 0,
+      "step": 8,
+      "pilot_game": false,
+      "proposed": "dice white tuna with knife",
+      "final": "dice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 0,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "slice block of cheese with knife",
+      "final": "slice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with oven",
+      "final": "cook block of cheese with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 0,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "cook purple potato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 1,
+      "step": 12,
+      "pilot_game": false,
+      "proposed": "dice purple potato with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 1,
+      "step": 20,
+      "pilot_game": false,
+      "proposed": "slice block of cheese with knife",
+      "final": "slice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 1,
+      "step": 21,
+      "pilot_game": false,
+      "proposed": "dice purple potato with knife",
+      "final": "dice purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 1,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "dice white tuna with knife",
+      "final": "dice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 1,
+      "step": 32,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with oven",
+      "final": "cook block of cheese with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 1,
+      "step": 33,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "cook purple potato with stove",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 2,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "dice purple potato with knife",
+      "final": "dice purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 2,
+      "step": 11,
+      "pilot_game": false,
+      "proposed": "dice white tuna with knife",
+      "final": "dice white tuna with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 2,
+      "step": 22,
+      "pilot_game": false,
+      "proposed": "slice block of cheese with knife",
+      "final": "slice block of cheese with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 2,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "cook block of cheese with oven",
+      "final": "cook block of cheese with oven",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 33,
+      "replicate": 2,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "cook purple potato with oven",
+      "final": "cook purple potato with stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 0,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "drop orange bell pepper",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 0,
+      "step": 23,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 0,
+      "step": 31,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 0,
+      "step": 33,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 1,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 1,
+      "step": 27,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 1,
+      "step": 34,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 1,
+      "step": 36,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 1,
+      "step": 41,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 2,
+      "step": 9,
+      "pilot_game": false,
+      "proposed": "slice purple potato with knife",
+      "final": "slice purple potato with knife",
+      "revised": false,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 2,
+      "step": 10,
+      "pilot_game": false,
+      "proposed": "cook purple potato with stove",
+      "final": "examine stove",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 2,
+      "step": 13,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 2,
+      "step": 24,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go north",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 2,
+      "step": 25,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go west",
+      "revised": true,
+      "unreadable": false
+    },
+    {
+      "seed": 34,
+      "replicate": 2,
+      "step": 29,
+      "pilot_game": false,
+      "proposed": "chop orange bell pepper with knife",
+      "final": "go south",
+      "revised": true,
+      "unreadable": false
+    }
+  ]
+}

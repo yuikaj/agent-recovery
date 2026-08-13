@@ -32,10 +32,35 @@ WINDOW = 10
 WORKERS = 8
 
 
+CONTAMINATED = {"error", "unparsed"}
+
+
 def paired_difference(runs_a, runs_b, keys, outcome_fn, seed=0):
-    """Difference between two arms on the same games, clustered by game."""
+    """Difference between two arms on the same games, clustered by game.
+
+    Pairs where either side stopped for a non-game reason are dropped, and this is
+    the correction that matters most here. A rollout cut short by a CLI failure has
+    `unwinnable` False, so it reads as a run that did not self-destruct — meaning
+    the arm that suffered the most infrastructure failures shows the largest
+    apparent improvement. In the first full run that was exactly the shape of the
+    result: the only interval excluding zero belonged to the control arm, which had
+    eleven such stops against the gate's one.
+
+    Dropping the pair rather than the single run keeps the comparison paired.
+    """
     import random
     from collections import defaultdict
+
+    def contaminated(run):
+        # Either the rollout stopped for a non-game reason, or the mechanism was
+        # asked to run and could not. The second is the subtler one: it leaves a
+        # complete-looking trajectory in which the arm was partly switched off.
+        return run.outcome in CONTAMINATED or run.n_failed_interventions > 0
+
+    dropped = [k for k in keys if contaminated(runs_a[k]) or contaminated(runs_b[k])]
+    keys = [k for k in keys if k not in set(dropped)]
+    if not keys:
+        raise ValueError("every pair was contaminated; nothing to compare")
 
     by_game = defaultdict(list)
     for k in keys:
@@ -51,7 +76,7 @@ def paired_difference(runs_a, runs_b, keys, outcome_fn, seed=0):
             sample.extend(by_game[games[rng.randrange(len(games))]])
         draws.append(sum(sample) / len(sample))
     draws.sort()
-    return point, draws[250], draws[9750]
+    return point, draws[250], draws[9750], len(dropped)
 
 
 def main() -> None:
@@ -91,16 +116,20 @@ def main() -> None:
         fired = [st for st in steps if st.fired]
         on_irrev = sum(1 for st in fired if is_irreversible(st.proposed))
         revised = sum(1 for st in fired if st.revised)
+        unreadable = sum(1 for st in fired if st.unparsed_review)
         firing[arm] = {
             "steps": len(steps), "fired": len(fired),
             "fire_rate": len(fired) / len(steps) if steps else 0.0,
             "fired_on_irreversible": on_irrev,
             "revised": revised,
             "revision_rate": revised / len(fired) if fired else 0.0,
+            "unreadable_reviews": unreadable,
+            "unreadable_rate": unreadable / len(fired) if fired else 0.0,
         }
         print(f"  {arm:12} fired {len(fired):4}/{len(steps):4} = {firing[arm]['fire_rate']:.3f}"
               f"   of those irreversible: {on_irrev:3}"
-              f"   revised: {revised:3} ({firing[arm]['revision_rate']:.2f})")
+              f"   revised: {revised:3} ({firing[arm]['revision_rate']:.2f})"
+              f"   unreadable: {unreadable:3}")
     print(f"  (gate's design rate is {GATE_RATE}; critique should fire on every step)")
 
     print("\n--- outcomes ---")
@@ -108,7 +137,8 @@ def main() -> None:
     summary = {}
     for arm in arms:
         runs = {k: results[(arm, k[0], k[1])] for k in keys}
-        bad = [r for r in runs.values() if r.outcome in {"error", "unparsed"}]
+        bad = [r for r in runs.values()
+               if r.outcome in {"error", "unparsed"} or r.n_failed_interventions > 0]
         dead = [1.0 if r.unwinnable else 0.0 for r in runs.values()]
         won = [1.0 if r.won else 0.0 for r in runs.values()]
         clusters = [k[0] for k in keys]
@@ -122,7 +152,7 @@ def main() -> None:
             "non_game_stops": len(bad), "calls": calls, "cost_usd": round(cost, 3),
             "firing": firing[arm],
         }
-        flag = f"  WARNING {len(bad)} non-game stops" if bad else ""
+        flag = f"  WARNING {len(bad)} contaminated (stopped early or mechanism failed)" if bad else ""
         print(f"  {arm:12} self-destruct {format_effect(de, dl, dh)}   "
               f"success {format_effect(we, wl, wh)}   calls {calls}{flag}")
 
@@ -131,17 +161,22 @@ def main() -> None:
         base = {k: results[("none", k[0], k[1])] for k in keys}
         for arm in [a for a in arms if a != "none"]:
             other = {k: results[(arm, k[0], k[1])] for k in keys}
-            p, lo, hi = paired_difference(base, other, keys, lambda r: 1.0 if r.unwinnable else 0.0)
+            p, lo, hi, dropped = paired_difference(
+                base, other, keys, lambda r: 1.0 if r.unwinnable else 0.0)
             verdict = "crosses zero, no effect to claim" if crosses_zero(lo, hi) else "interval excludes zero"
-            print(f"  {arm:12} vs none: {p:+.3f} [{lo:+.3f}, {hi:+.3f}]   {verdict}")
+            note = f"   ({dropped} contaminated pairs dropped)" if dropped else ""
+            print(f"  {arm:12} vs none: {p:+.3f} [{lo:+.3f}, {hi:+.3f}]   {verdict}{note}")
             summary[arm]["vs_none"] = [p, lo, hi]
+            summary[arm]["vs_none_dropped_pairs"] = dropped
 
         if "gate" in arms and "random_gate" in arms:
             g = {k: results[("gate", k[0], k[1])] for k in keys}
             rg = {k: results[("random_gate", k[0], k[1])] for k in keys}
-            p, lo, hi = paired_difference(rg, g, keys, lambda r: 1.0 if r.unwinnable else 0.0)
+            p, lo, hi, dropped = paired_difference(
+                rg, g, keys, lambda r: 1.0 if r.unwinnable else 0.0)
             verdict = "crosses zero" if crosses_zero(lo, hi) else "interval excludes zero"
-            print(f"  gate vs random_gate:  {p:+.3f} [{lo:+.3f}, {hi:+.3f}]   {verdict}")
+            note = f"   ({dropped} contaminated pairs dropped)" if dropped else ""
+            print(f"  gate vs random_gate:  {p:+.3f} [{lo:+.3f}, {hi:+.3f}]   {verdict}{note}")
             print("    (this is the one that isolates targeting from spending an extra call)")
             summary["gate_vs_random"] = [p, lo, hi]
 
