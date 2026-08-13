@@ -3588,5 +3588,13 @@
         ]
       }
     ]
+  },
+  "paired_difference_self_destruct": {
+    "description": "full history minus 10-turn window, clustered by game",
+    "estimate": 0.06666666666666667,
+    "low": -0.06666666666666667,
+    "high": 0.23333333333333334,
+    "crosses_zero": true,
+    "n_pairs": 30
   }
 }

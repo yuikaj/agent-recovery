@@ -1,0 +1,213 @@
+# agent-recovery
+
+A long-horizon agent, an environment that tells it the moment it has failed, and
+the finding that being told does not help.
+
+The agent plays generated TextWorld cooking games: find ingredients across a
+dozen rooms, prepare each one the way the recipe demands, serve the meal. Twenty
+to thirty moves if played perfectly. It wins 12.5% of the time, and 72% of its
+runs end with the agent destroying its own game.
+
+The interesting part is not that it fails. It is *how* the failure is
+distributed, and what that implies about the recovery machinery everyone reaches
+for.
+
+## The mistake this is built around
+
+The recipe calls for a bell pepper grilled on the BBQ. The agent cooks it on the
+stove. Same ingredient, same verb, wrong appliance — and cooking is irreversible,
+so the meal can never be completed. The environment says so at once:
+
+```
+You cook the orange bell pepper.
+
+                    *** You lost! ***
+```
+
+Immediately, unmistakably, and one action too late. There is nothing to recover
+from; the episode is over. In the baseline, 86 of 120 rollouts end this way, and
+80 of those 86 are a `cook`.
+
+The agent is not confused about the recipe. In the run above it read the cookbook
+at step one and the text was still in its context nine steps later.
+
+## What the engine knows and the agent does not
+
+Every number here comes from the game engine, not from a model. TextWorld
+recomputes the optimal remaining plan from the current state at every step, so
+its length is an exact distance to the goal, and a step can be graded by
+subtracting two of them:
+
+| grade | meaning | announced? | recoverable? |
+|---|---|---|---|
+| progress | distance fell | — | — |
+| free | distance unchanged | — | — |
+| reversible | distance +1 | **no** | yes |
+| costly | distance +2 or more | **no** | yes |
+| fatal | run is unwinnable | **yes, loudly** | **no** |
+
+This grading is why the study does not use an LLM judge. The companion
+[judge-audit](https://github.com/yuikaj/judge-audit) measured a judge flipping
+14.1% of its own verdicts on a re-ask and dropping to chance in a specialist
+domain once the evidence was removed. Error propagation measured on a ruler with
+that much play in it is unreportable.
+
+The two right-hand columns are the whole result. **The loud failures are the
+unrecoverable ones, and the recoverable ones are silent.** The environment says
+nothing while the agent drifts, and shouts only once nothing can be done.
+
+## Baseline
+
+24 games, 5 replicates each, 120 rollouts, nothing intervening. Intervals are
+bootstrap percentiles clustered by game, because replicates on one game are not
+independent evidence.
+
+| | |
+|---|---|
+| success | **0.125** [0.042, 0.225] |
+| self-destruct | **0.717** [0.608, 0.825] |
+| outcomes | 86 unwinnable, 19 step limit, 15 won |
+| the agent's own steps | 40.5% non-progress (1777 progress, 683 reversible, 409 free, 86 fatal, 34 costly) |
+| fatal actions | `cook` 80, `eat` 5, `slice` 1 |
+
+The fatal step lands at a median 85% of the way through the optimal plan. The
+navigation and the gathering go right; the run dies at the end, on one wrong
+appliance.
+
+## It is not a memory problem
+
+The obvious explanation is that the recipe scrolled out of the context window.
+The prompt carried the last ten turns and the median fatal step was the
+twenty-second, so by then the cookbook was gone. Testing it costs one experiment:
+
+| history shown | self-destruct |
+|---|---|
+| last 10 turns | 0.700 [0.367, 0.967] |
+| entire trajectory | 0.767 [0.433, 0.967] |
+
+Paired and clustered by game, the difference is **+0.067 [−0.067, +0.233]**. The
+interval crosses zero, so there is no effect to claim in either direction, and in
+particular no evidence that remembering more helps. With the entire trajectory in
+context, every fatal action is still a `cook`.
+
+## Which recovery mechanism actually buys anything
+
+If the dominant failure is announced only after it is irreversible, then reacting
+to feedback cannot touch it and acting before the commitment can. Four arms, 24
+games × 3 replicates each, 288 rollouts:
+
+- **`none`** — the baseline.
+- **`critique`** — reactive. Every step, the proposed command goes back for review
+  against what has happened. This is the shape of self-critique and reflexion.
+- **`gate`** — proactive. Fires only when the proposal is irreversible, and does
+  not ask whether it is a good idea: it demands the recipe requirement for that
+  ingredient be stated before committing.
+- **`random_gate`** — the control. An extra call at the same rate the gate
+  actually fires, at random steps, with generic wording.
+
+| arm | self-destruct | vs `none` | calls |
+|---|---|---|---|
+| `none` | 0.722 [0.611, 0.833] | — | 1812 |
+| `critique` | 0.708 [0.583, 0.833] | −0.014 [−0.097, +0.083] — crosses zero | 3646 |
+| `random_gate` | 0.764 [0.639, 0.889] | +0.042 [−0.028, +0.111] — crosses zero | 2133 |
+| **`gate`** | **0.486** [0.347, 0.625] | **−0.236 [−0.375, −0.111]** | 2910 |
+
+**`gate` − `random_gate` = −0.278 [−0.403, −0.153].**
+
+That last line is the one that matters. Without a cost-matched control, any gain
+from the gate could be nothing but the extra call, and the control says an extra
+call bought at the same rate buys nothing at all.
+
+Reviewing every step costs twice the calls and moves nothing. Spending the same
+call immediately before an irreversible action, at 1.6× the baseline's calls,
+moves the dominant failure by 24 points.
+
+The mechanism reading agrees with the outcome:
+
+| arm | fired | changed the command |
+|---|---|---|
+| `critique` | 1823 (every step) | 170 (9%) |
+| `random_gate` | 391 | 45 (12%) |
+| `gate` | 563 (all irreversible) | **288 (51%)** |
+
+When the gate changes the command, the replacement is usually `go` or `examine` —
+the agent abandons the irreversible action and goes to read the cookbook or fetch
+something first. The information was always available. What was missing was a
+reason to consult it *at the moment of commitment*.
+
+## What this does not show
+
+- **One model** (Haiku 4.5) and **one task family**. Whether a stronger model
+  needs the gate at all is untested, and it is the obvious next experiment.
+- **The gate knows what irreversible means.** It fires on a verb list supplied by
+  the harness. A gate that had to infer irreversibility from the environment is a
+  harder and more useful thing, and this is not it.
+- **The silent band is uncharacterised.** Reversible and costly errors are 24% of
+  steps and no experiment here follows what they cost downstream. The propagation
+  question the project started with is still open; it simply turned out not to be
+  where the failures are.
+- **Success rates are low everywhere** (0.10 to 0.22). The gate moves
+  self-destruction much more clearly than it moves winning, and with intervals
+  this wide the success column supports no claim on its own.
+
+## Reproducing
+
+```bash
+uv venv --python 3.11 .venv
+uv pip install --python .venv/bin/python -e ".[dev]"   # NOT --only-binary: jericho compiles
+.venv/bin/python -m pytest -q
+
+.venv/bin/python scripts/03_build_suite.py     # compile and validate 24 games
+.venv/bin/python scripts/04_baseline.py        # 120 rollouts
+.venv/bin/python scripts/05_mechanisms.py      # 288 rollouts, four arms
+.venv/bin/python scripts/05_mechanisms.py --offline   # re-analyse from cache, no calls
+```
+
+Model calls go through the Claude Code CLI in headless mode with no tools, no
+settings sources, and a neutral working directory, so the agent under study is
+not reading this repository's notes about what the experiment expects. Every call
+is cached per replicate — per *replicate*, deliberately, because a cache keyed on
+the prompt alone returns the first answer to every repeat and reports a perfectly
+deterministic agent no matter how erratic it is.
+
+`--offline` answers only from cache and never spawns the CLI. Analysis gets rerun
+far more often than it gets run.
+
+## Things that went wrong, and what they cost
+
+Each of these produced numbers that looked fine.
+
+**A success rate that measured the CLI.** The first noise floor reported 0.133
+with a properly clustered interval. Twenty-one of its thirty rollouts had stopped
+on CLI errors, fifteen at step zero, and the rollout kept no record of why it
+stopped. Rollouts now record their stop reason.
+
+**An empty plan read as a loss.** `--drop` bounds inventory capacity and produces
+games whose quest the planner cannot solve, so `policy_commands` is empty from
+turn one. The observation code treated any empty plan as a lost run and reported
+the opening position of a playable game as unwinnable. `lost` is now the sole
+authority; an empty plan in a live state raises instead.
+
+**A game file that was not the game.** Editing a preset in place left games
+compiled from the old arguments on disk under the same name, and they were handed
+straight back. Filenames now carry a digest of the arguments.
+
+**A parser that is not thread-safe.** TextWorld loads game metadata through a
+module-level tatsu parser with mutable stacks. Loading concurrently corrupts it,
+and being a race it ran clean for thirty rollouts and died on the next batch.
+Loading is serialised; stepping is not.
+
+**A mechanism switched off and recorded as agreement.** When an intervention's own
+call failed, the code kept the original proposal and recorded `fired, not
+revised` — indistinguishable from the agent reading the gate and agreeing. The
+failures were not flaky calls but the usage window running out, and the result was
+that the gate's revision rate was recorded as 0.11 against a true 0.51. The first
+reading of the whole matrix — "the gate buys nothing" — was measured on a gate
+that was switched off for half its firings. Interventions now record failure and
+contaminated rollouts are dropped.
+
+**The control flattered by its own failures.** A rollout cut short cannot go on to
+self-destruct, so the arm that lost the most rollouts looked the most effective.
+On partial data the control read 0.639 and was the only arm whose interval
+excluded zero. Completed, it reads 0.764 and claims nothing. The control exists to
+catch exactly this kind of artefact and was very nearly taken in by one.
