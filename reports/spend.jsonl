@@ -6,3 +6,4 @@
 {"experiment": "04_baseline", "calls": 2989, "cached": 2824, "live": 165, "cost_usd": 1.3139}
 {"experiment": "05_mechanisms_pilot", "calls": 974, "cached": 493, "live": 481, "cost_usd": 3.643}
 {"experiment": "05_mechanisms", "calls": 9396, "cached": 6253, "live": 3143, "cost_usd": 17.1817}
+{"experiment": "05_mechanisms_offline", "calls": 10370, "cached": 7621, "live": 2749, "cost_usd": 0.0}

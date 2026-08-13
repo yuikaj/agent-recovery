@@ -81,6 +81,9 @@ def paired_difference(runs_a, runs_b, keys, outcome_fn, seed=0):
 
 def main() -> None:
     pilot = "--pilot" in sys.argv
+    # Offline answers only from cache. Run it before spending anything to see how
+    # much of the matrix is already paid for and what a completing run would cost.
+    offline = "--offline" in sys.argv
     specs = read_manifest(ROOT / "games" / "manifest.json")
     if pilot:
         specs, replicates, arms = specs[:4], 2, ["gate", "critique", "random_gate"]
@@ -91,7 +94,8 @@ def main() -> None:
           f"x {len(arms)} arms = {len(specs) * replicates * len(arms)} rollouts", flush=True)
 
     runner = ModelRunner(cache_dir=ROOT / "cache",
-                         config=ModelConfig(system_prompt=SYSTEM_PROMPT))
+                         config=ModelConfig(system_prompt=SYSTEM_PROMPT),
+                         offline=offline)
     paths = {s.seed: ROOT / s.path for s in specs}
     jobs = [(arm, s.seed, r) for arm in arms for s in specs for r in range(replicates)]
     results = {}
@@ -184,6 +188,8 @@ def main() -> None:
     cached = sum(1 for r in results.values() for st in r.steps if st.cached)
     cost = sum(r.cost_usd for r in results.values())
     tag = "05_mechanisms_pilot" if pilot else "05_mechanisms"
+    if offline:
+        tag += "_offline"
     record(ROOT / "reports" / "spend.jsonl", tag, calls, cached, cost)
     print(f"\ncalls {calls} ({cached} cached)  cost ${cost:.2f}")
 
