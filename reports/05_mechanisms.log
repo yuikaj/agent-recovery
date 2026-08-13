@@ -1,23 +1,52 @@
 FULL: 24 games x 3 replicates x 4 arms = 288 rollouts
-  10/288
-  20/288
-  30/288
-  40/288
-  50/288
-  60/288
-  70/288
-  80/288
-  90/288
-  100/288
-  110/288
-  120/288
-  130/288
-  140/288
-  150/288
-  160/288
-  170/288
-  180/288
-  190/288
-  200/288
-  210/288
-  220/288
+  10/288 rollouts, 0 live calls
+  20/288 rollouts, 0 live calls
+  30/288 rollouts, 0 live calls
+  40/288 rollouts, 0 live calls
+  50/288 rollouts, 0 live calls
+  60/288 rollouts, 0 live calls
+  70/288 rollouts, 0 live calls
+  80/288 rollouts, 0 live calls
+  90/288 rollouts, 0 live calls
+  100/288 rollouts, 0 live calls
+  110/288 rollouts, 0 live calls
+  120/288 rollouts, 0 live calls
+  130/288 rollouts, 0 live calls
+  140/288 rollouts, 0 live calls
+  150/288 rollouts, 0 live calls
+  160/288 rollouts, 0 live calls
+  170/288 rollouts, 0 live calls
+  180/288 rollouts, 0 live calls
+  190/288 rollouts, 0 live calls
+  200/288 rollouts, 0 live calls
+  210/288 rollouts, 0 live calls
+  220/288 rollouts, 0 live calls
+  230/288 rollouts, 0 live calls
+  240/288 rollouts, 18 live calls
+  250/288 rollouts, 49 live calls
+  260/288 rollouts, 74 live calls
+  270/288 rollouts, 104 live calls
+  280/288 rollouts, 133 live calls
+
+--- did each arm fire where it claims to ---
+  none         fired    0/1812 = 0.000   of those irreversible:   0   revised:   0 (0.00)   unreadable:   0
+  critique     fired 1823/1823 = 1.000   of those irreversible: 262   revised: 170 (0.09)   unreadable:   0
+  gate         fired  563/2347 = 0.240   of those irreversible: 563   revised: 288 (0.51)   unreadable:   0
+  random_gate  fired  391/1742 = 0.224   of those irreversible:  52   revised:  45 (0.12)   unreadable:   1
+  (gate's design rate is 0.24; critique should fire on every step)
+
+--- outcomes ---
+  none         self-destruct 0.722 [0.611, 0.833]   success 0.111 [0.042, 0.194]   calls 1812
+  critique     self-destruct 0.708 [0.583, 0.833]   success 0.125 [0.042, 0.222]   calls 3646
+  gate         self-destruct 0.486 [0.347, 0.625]   success 0.222 [0.097, 0.361]   calls 2910
+  random_gate  self-destruct 0.764 [0.639, 0.889]   success 0.097 [0.014, 0.194]   calls 2133
+
+--- paired differences on self-destruct, clustered by game ---
+  critique     vs none: -0.014 [-0.097, +0.083]   crosses zero, no effect to claim
+  gate         vs none: -0.236 [-0.375, -0.111]   interval excludes zero
+  random_gate  vs none: +0.042 [-0.028, +0.111]   crosses zero, no effect to claim
+  gate vs random_gate:  -0.278 [-0.403, -0.153]   interval excludes zero
+    (this is the one that isolates targeting from spending an extra call)
+
+calls 10501 (7540 cached)  cost $2.80
+wrote reports/05_mechanisms.json

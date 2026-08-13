@@ -7,3 +7,4 @@
 {"experiment": "05_mechanisms_pilot", "calls": 974, "cached": 493, "live": 481, "cost_usd": 3.643}
 {"experiment": "05_mechanisms", "calls": 9396, "cached": 6253, "live": 3143, "cost_usd": 17.1817}
 {"experiment": "05_mechanisms_offline", "calls": 10370, "cached": 7621, "live": 2749, "cost_usd": 0.0}
+{"experiment": "05_mechanisms", "calls": 10501, "cached": 7540, "live": 2961, "cost_usd": 2.7986}

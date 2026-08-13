@@ -107,10 +107,18 @@ def main() -> None:
             for arm, seed, r in jobs
         }
         for fut in as_completed(futures):
-            results[futures[fut]] = fut.result()
+            run = fut.result()
+            results[futures[fut]] = run
             done += 1
             if done % 10 == 0:
-                print(f"  {done}/{len(jobs)}", flush=True)
+                # Live calls, not rollouts: the progress that matters is budget
+                # burned, and most of a resumed run is cache replay that costs
+                # nothing. Reporting rollouts alone hid this last time.
+                live = sum(1 for r in results.values() for st in r.steps if not st.cached)
+                limited = sum(1 for r in results.values()
+                              if r.stop_reason and "usage-limit" in str(r.stop_reason))
+                note = f"  USAGE-LIMITED {limited}" if limited else ""
+                print(f"  {done}/{len(jobs)} rollouts, {live} live calls{note}", flush=True)
 
     print("\n--- did each arm fire where it claims to ---")
     firing = {}
