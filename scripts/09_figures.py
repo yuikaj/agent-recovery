@@ -166,16 +166,62 @@ def severity_figure(baseline: dict, theme: str) -> None:
     plt.close(fig)
 
 
+def depth_figure(inj: dict, theme: str) -> None:
+    """Recovery against how late the silent error was injected."""
+    c = THEMES[theme]
+    depths = [float(d) for d in inj["by_depth"]]
+    all_rate = [inj["by_depth"][str(d)]["recovered"] for d in depths]
+    ample = [inj["by_depth"][str(d)]["recovered_ample_runway"] for d in depths]
+    x = [d * 100 for d in depths]
+
+    fig, ax = plt.subplots(figsize=(7.0, 3.8))
+    fig.patch.set_facecolor(c["bg"])
+    ax.set_facecolor(c["bg"])
+
+    ax.plot(x, all_rate, "-o", color=c["accent"], lw=2.2, ms=8,
+            label="all injections", zorder=3)
+    ax.plot(x, ample, "--o", color=c["flat"], lw=1.8, ms=6,
+            label="only those with 15+ steps left", zorder=2)
+    for xi, yi in zip(x, all_rate):
+        ax.annotate(f"{yi:.2f}", (xi, yi), textcoords="offset points",
+                    xytext=(0, 11), ha="center", color=c["accent"], fontsize=10)
+
+    ax.set_xlabel("how far into the run the silent error was injected (% of the run)",
+                  color=c["fg"], fontsize=10)
+    ax.set_ylabel("caught back up", color=c["fg"], fontsize=10)
+    ax.set_ylim(0, 1.0)
+    ax.set_xticks(x)
+    ax.set_xticklabels([f"{int(v)}%" for v in x])
+    ax.tick_params(colors=c["muted"], labelsize=9)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    for side in ("left", "bottom"):
+        ax.spines[side].set_color(c["grid"])
+    ax.grid(color=c["grid"], lw=0.7, alpha=0.6, zorder=0)
+    ax.set_axisbelow(True)
+    leg = ax.legend(frameon=False, fontsize=9, loc="upper right")
+    for t in leg.get_texts():
+        t.set_color(c["fg"])
+    fig.tight_layout()
+    fig.savefig(FIGDIR / f"depth-{theme}.png", dpi=200, facecolor=c["bg"])
+    plt.close(fig)
+
+
 def main() -> None:
     FIGDIR.mkdir(parents=True, exist_ok=True)
     mech = json.loads((ROOT / "reports" / "05_mechanisms.json").read_text())
     record_severity_shares(ROOT / "reports" / "04_baseline.json")
     baseline = json.loads((ROOT / "reports" / "04_baseline.json").read_text())
 
+    inj_path = ROOT / "reports" / "10_injection.json"
+    inj = json.loads(inj_path.read_text()) if inj_path.exists() else None
+
     for theme in THEMES:
         arms_figure(mech, theme)
         firing_figure(mech, theme)
         severity_figure(baseline, theme)
+        if inj:
+            depth_figure(inj, theme)
 
     for p in sorted(FIGDIR.glob("*.png")):
         print(f"  wrote {p.relative_to(ROOT)}")

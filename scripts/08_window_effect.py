@@ -24,7 +24,7 @@ def paired_clustered_difference(pairs, seed=0, n_boot=10_000):
     by_cluster = defaultdict(list)
     for cluster, delta in pairs:
         by_cluster[cluster].append(delta)
-    clusters = list(by_cluster)
+    clusters = sorted(by_cluster)   # never insertion order
     flat = [v for c in clusters for v in by_cluster[c]]
     point = sum(flat) / len(flat)
     rng = random.Random(seed)

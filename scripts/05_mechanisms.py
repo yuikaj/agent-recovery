@@ -65,7 +65,7 @@ def paired_difference(runs_a, runs_b, keys, outcome_fn, seed=0):
     by_game = defaultdict(list)
     for k in keys:
         by_game[k[0]].append(outcome_fn(runs_b[k]) - outcome_fn(runs_a[k]))
-    games = list(by_game)
+    games = sorted(by_game)   # never insertion order; see stats.clustered_bootstrap
     flat = [v for g in games for v in by_game[g]]
     point = sum(flat) / len(flat)
     rng = random.Random(seed)

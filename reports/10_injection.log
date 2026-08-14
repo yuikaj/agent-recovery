@@ -1,0 +1,25 @@
+71 injections planned across 24 games
+  10/71, 85 live calls
+  20/71, 246 live calls
+  30/71, 352 live calls
+  40/71, 575 live calls
+  50/71, 691 live calls
+  60/71, 795 live calls
+  70/71, 959 live calls
+
+71 injected runs analysed
+
+recovered from a silent error: 0.493 [0.361, 0.625]
+final outcome changed:         0.239 [0.116, 0.366]
+
+by injection depth:
+   25% through: n= 24  recovered 0.75   median steps to recover 4
+   50% through: n= 23  recovered 0.48   median steps to recover 2
+   75% through: n= 24  recovered 0.25   median steps to recover 1
+
+severity injected: {'reversible': 71}
+outcomes after injection: {'unwinnable': 51, 'won': 8, 'step_limit': 12}
+
+calls 1994 (999 cached)  cost $7.62
+
+wrote reports/10_injection.json

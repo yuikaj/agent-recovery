@@ -38,7 +38,13 @@ def clustered_bootstrap(
     grouped: dict[object, list[float]] = defaultdict(list)
     for v, c in zip(values, clusters):
         grouped[c].append(float(v))
-    keys = list(grouped)
+    # Sorted, not insertion-ordered. Callers that collect results with
+    # `as_completed` hand them over in completion order, which varies run to run,
+    # and the resampling sequence follows the key order — so the same data
+    # produced intervals that differed in the third decimal between reruns. Caught
+    # by the provenance audit when the README quoted 0.116 and the stored value
+    # was 0.114.
+    keys = sorted(grouped, key=repr)
 
     point = statistic([float(v) for v in values])
     rng = random.Random(seed)

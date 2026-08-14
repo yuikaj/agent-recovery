@@ -8,3 +8,9 @@
 {"experiment": "05_mechanisms", "calls": 9396, "cached": 6253, "live": 3143, "cost_usd": 17.1817}
 {"experiment": "05_mechanisms_offline", "calls": 10370, "cached": 7621, "live": 2749, "cost_usd": 0.0}
 {"experiment": "05_mechanisms", "calls": 10501, "cached": 7540, "live": 2961, "cost_usd": 2.7986}
+{"experiment": "10_injection", "calls": 1994, "cached": 999, "live": 995, "cost_usd": 7.6169}
+{"experiment": "10_injection", "calls": 1994, "cached": 1994, "live": 0, "cost_usd": 0.0}
+{"experiment": "10_injection", "calls": 1994, "cached": 1994, "live": 0, "cost_usd": 0.0}
+{"experiment": "04_baseline", "calls": 2989, "cached": 2989, "live": 0, "cost_usd": 0.0}
+{"experiment": "05_mechanisms", "calls": 10501, "cached": 7724, "live": 2777, "cost_usd": 0.0}
+{"experiment": "05_mechanisms", "calls": 10501, "cached": 7724, "live": 2777, "cost_usd": 0.0}

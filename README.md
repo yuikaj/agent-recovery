@@ -150,6 +150,64 @@ the agent abandons the irreversible action and goes to read the cookbook or fetc
 something first. The information was always available. What was missing was a
 reason to consult it *at the moment of commitment*.
 
+## The other half: what a silent error costs
+
+The loud failures are unrecoverable, so recovery has to be studied on the quiet
+band — the reversible steps the environment says nothing about. Those are 22.9% of
+everything the agent does and, until this experiment, nothing here had followed
+one downstream.
+
+The design is paired by construction rather than by grouping. The prompt at step
+*k* contains the trajectory that produced it, so an injected run and the run it
+came from share byte-identical prefixes and identical cache entries, diverge on
+exactly one action, and cost model calls only after that point. The clean run is
+not a control group; it is the same run before it was pushed.
+
+Injections are chosen from what the game actually affords at the branch point and
+graded by the engine. A sabotage the agent could never have selected would measure
+a strawman. All 71 turned out to be reversible ones, which is what the baseline
+would predict — reversible steps outnumber costly ones twenty to one.
+
+Recovery is measured against the counterfactual, not against the optimum: the run
+has caught up once its distance to the goal is no longer behind the clean run's at
+the same step. Measured against the optimal plan instead, the agent's ordinary
+drift would be counted as failure to recover.
+
+| injected at | n | caught back up | median steps to catch up |
+|---|---|---|---|
+| 25% through the run | 24 | **0.75** | 4 |
+| 50% | 23 | 0.48 | 2 |
+| 75% | 24 | **0.25** | 1 |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="reports/figures/depth-dark.png">
+  <img src="reports/figures/depth-light.png" alt="Recovery from an injected silent error falls from 0.75 when injected a quarter of the way through the run to 0.25 at three quarters, and to 0.15 when only injections with ample runway are counted.">
+</picture>
+
+Overall, 0.493 [0.361, 0.629] of injected runs catch up, and 0.239 [0.114, 0.366]
+end differently than they would have.
+
+**A late silent error is much harder to come back from than an early one**, and
+that is not an artefact of running out of turns: restricted to injections with at
+least fifteen steps still available, the gradient steepens rather than flattens,
+to 0.75 / 0.48 / **0.15**.
+
+Two things about this table should not be over-read.
+
+The median steps-to-catch-up *falls* with depth, from 4 to 1, which is survivorship
+rather than speed: late injections that are ever recovered are recovered
+immediately, and the rest never are.
+
+And catching up mostly does not change how the run ends. Of the injected runs that
+caught back up, 25 still ended unwinnable — because what ends a run is usually the
+fatal `cook`, which has nothing to do with the injected error. Recovering from the
+silent failure and avoiding the loud one are separate problems, which is the same
+conclusion the arms reached from the other direction.
+
+A limitation of the criterion, stated because the number moves: "did not catch up"
+is not "failed". Six injected runs won outright while never drawing level with the
+clean run step for step, because the clean run got there faster.
+
 ## What this does not show
 
 - **One model** (Haiku 4.5) and **one task family**. Whether a stronger model
@@ -157,10 +215,9 @@ reason to consult it *at the moment of commitment*.
 - **The gate knows what irreversible means.** It fires on a verb list supplied by
   the harness. A gate that had to infer irreversibility from the environment is a
   harder and more useful thing, and this is not it.
-- **The silent band is uncharacterised.** Reversible and costly errors are 24% of
-  steps and no experiment here follows what they cost downstream. The propagation
-  question the project started with is still open; it simply turned out not to be
-  where the failures are.
+- **The silent band is measured only for reversible errors.** Every injection that
+  came up was reversible; costly steps are rare enough (34 against 683 in the
+  baseline) that none was drawn, so what a larger silent error costs is untested.
 - **Success rates are low everywhere** (0.10 to 0.22). The gate moves
   self-destruction much more clearly than it moves winning, and with intervals
   this wide the success column supports no claim on its own.

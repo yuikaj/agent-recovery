@@ -93,7 +93,7 @@
       },
       "non_game_stops": 0,
       "calls": 2910,
-      "cost_usd": 0.23,
+      "cost_usd": 0.0,
       "firing": {
         "steps": 2347,
         "fired": 563,
@@ -129,7 +129,7 @@
       },
       "non_game_stops": 0,
       "calls": 2133,
-      "cost_usd": 2.569,
+      "cost_usd": 0.0,
       "firing": {
         "steps": 1742,
         "fired": 391,
