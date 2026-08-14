@@ -70,6 +70,11 @@ independent evidence.
 | the agent's own steps | 40.5% non-progress (1777 progress, 683 reversible, 409 free, 86 fatal, 34 costly) |
 | fatal actions | `cook` 80, `eat` 5, `slice` 1 |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="reports/figures/severity-dark.png">
+  <img src="reports/figures/severity-light.png" alt="The agent's own steps graded by the engine: 59.5% progress, 13.7% free, 22.9% reversible, 1.1% costly, 2.9% fatal.">
+</picture>
+
 The fatal step lands at a median 85% of the way through the optimal plan. The
 navigation and the gathering go right; the run dies at the end, on one wrong
 appliance.
@@ -114,6 +119,11 @@ games × 3 replicates each, 288 rollouts:
 
 **`gate` − `random_gate` = −0.278 [−0.403, −0.153].**
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="reports/figures/arms-dark.png">
+  <img src="reports/figures/arms-light.png" alt="Self-destruct rate with clustered bootstrap intervals for four arms. Only the pre-commit gate, at 0.486, sits clear of the 0.722 baseline.">
+</picture>
+
 That last line is the one that matters. Without a cost-matched control, any gain
 from the gate could be nothing but the extra call, and the control says an extra
 call bought at the same rate buys nothing at all.
@@ -129,6 +139,11 @@ The mechanism reading agrees with the outcome:
 | `critique` | 1823 (every step) | 170 (9%) |
 | `random_gate` | 391 | 45 (12%) |
 | `gate` | 563 (all irreversible) | **288 (51%)** |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="reports/figures/firing-dark.png">
+  <img src="reports/figures/firing-light.png" alt="Share of firings where each mechanism changed the agent's command: critique 9%, random gate 12%, pre-commit gate 51%.">
+</picture>
 
 When the gate changes the command, the replacement is usually `go` or `examine` —
 the agent abandons the irreversible action and goes to read the cookbook or fetch
