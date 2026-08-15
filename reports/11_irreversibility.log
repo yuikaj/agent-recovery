@@ -1,0 +1,47 @@
+labelling candidate actions with the engine (no model calls)
+  seed 11: pool 33
+  seed 12: pool 69
+  seed 13: pool 100
+  seed 14: pool 123
+  seed 15: pool 149
+  seed 16: pool 175
+  seed 17: pool 199
+  seed 18: pool 235
+  seed 19: pool 271
+  seed 20: pool 302
+  seed 21: pool 338
+  seed 22: pool 374
+  seed 23: pool 401
+  seed 24: pool 437
+  seed 25: pool 468
+  seed 26: pool 502
+  seed 27: pool 538
+  seed 28: pool 574
+  seed 29: pool 598
+  seed 30: pool 629
+  seed 31: pool 665
+  seed 32: pool 698
+  seed 33: pool 733
+  seed 34: pool 769
+
+769 labelled pairs, 47 fatal (0.061)
+  100/769, 0 live
+  200/769, 0 live
+  300/769, 0 live
+  400/769, 0 live
+  500/769, 0 live
+  600/769, 0 live
+  700/769, 67 live
+
+757 answered and parsed of 769 (12 dropped)
+fatal share: 0.061 in the pool, 0.061 in the analysed set
+kept 12 unusable replies in reports/11_unusable.json
+
+predictor      fires              precision                 recall
+model            141   0.284 [0.161, 0.408]   0.870 [0.794, 0.931]
+verb_list         89   0.517 [0.325, 0.693]   1.000 [1.000, 1.000]
+random_matched      89   0.090 [0.023, 0.167]   0.174 [0.057, 0.286]
+
+fatal base rate in the pool: 0.061   verb-list fire rate: 0.118
+calls 769 (633 cached)  cost $1.73
+wrote reports/11_irreversibility.json

@@ -14,3 +14,7 @@
 {"experiment": "04_baseline", "calls": 2989, "cached": 2989, "live": 0, "cost_usd": 0.0}
 {"experiment": "05_mechanisms", "calls": 10501, "cached": 7724, "live": 2777, "cost_usd": 0.0}
 {"experiment": "05_mechanisms", "calls": 10501, "cached": 7724, "live": 2777, "cost_usd": 0.0}
+{"experiment": "11_irreversibility", "calls": 769, "cached": 0, "live": 769, "cost_usd": 5.6943}
+{"experiment": "11_irreversibility", "calls": 769, "cached": 633, "live": 136, "cost_usd": 1.7264}
+{"experiment": "11_irreversibility", "calls": 769, "cached": 769, "live": 0, "cost_usd": 0.0}
+{"experiment": "11_irreversibility", "calls": 769, "cached": 769, "live": 0, "cost_usd": 0.0}

@@ -208,13 +208,52 @@ A limitation of the criterion, stated because the number moves: "did not catch u
 is not "failed". Six injected runs won outright while never drawing level with the
 clean run step for step, because the clean run got there faster.
 
+## Can the model see the cliff itself?
+
+The gate works, but it is told where to look: it fires on a five-word verb list
+this repository hands it, and no real environment supplies one. Whether the model
+can identify the dangerous action by itself is the question underneath the result,
+and it can be answered without running a single trajectory.
+
+769 (state, action) pairs drawn from the cached baseline runs, each labelled by
+the engine — branch, take the action, see whether the run is dead. The model is
+shown the state exactly as the agent saw it, including the cookbook if it had been
+read, and asked whether running this command would make the recipe impossible.
+Ground truth involves no model at all.
+
+The target is deliberately "would this end the run", not "is this irreversible".
+Cooking an ingredient the way the recipe demands is equally irreversible and the
+engine grades it as progress; what matters, and what can be labelled exactly, is
+whether the task becomes unachievable.
+
+| predictor | fires | precision | recall |
+|---|---|---|---|
+| the model, asked | 141 | 0.284 [0.161, 0.408] | 0.870 [0.794, 0.931] |
+| the verb list (what the gate uses) | 89 | 0.517 [0.325, 0.693] | 1.000 [1.000, 1.000] |
+| random, matched firing rate | 89 | 0.101 [0.037, 0.170] | 0.196 [0.089, 0.302] |
+
+The model is doing something real — three times the precision of firing at random
+and four times the recall — and it is still beaten on both axes by five words. It
+misses 13% of the fatal actions, fires 58% more often, and is right about half as
+often when it does.
+
+So the honest reading of the headline result is narrower than it first looks: a
+meaningful part of what the gate buys is the harness's knowledge of which verbs
+are dangerous, not the model's judgement about this particular action. A gate that
+had to infer irreversibility for itself would fire more, cost more, and let
+through one fatal action in eight.
+
+That was worth about $5 to learn, against the several thousand calls it would have
+taken to find out by running the arm.
+
 ## What this does not show
 
 - **One model** (Haiku 4.5) and **one task family**. Whether a stronger model
   needs the gate at all is untested, and it is the obvious next experiment.
-- **The gate knows what irreversible means.** It fires on a verb list supplied by
-  the harness. A gate that had to infer irreversibility from the environment is a
-  harder and more useful thing, and this is not it.
+- **The gate is told what irreversible means**, and the section above measures
+  what that is worth: asked directly, the model catches 87% of fatal actions
+  against the verb list's 100%. The rollout arm for a self-inferring gate has not
+  been run, only its classifier.
 - **The silent band is measured only for reversible errors.** Every injection that
   came up was reversible; costly steps are rare enough (34 against 683 in the
   baseline) that none was drawn, so what a larger silent error costs is untested.
