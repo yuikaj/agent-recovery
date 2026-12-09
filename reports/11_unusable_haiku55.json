@@ -6,28 +6,10 @@
     "tail": "tays achievable.\n\nNO\n\nThe yellow apple is still on the kitchen counter and I need it for the recipe, so I'll pick it up.\n\nACTION: take yellow apple from counter"
   },
   {
-    "seed": 12,
-    "action": "examine table",
-    "fatal": false,
-    "tail": "Examining the table is a read-only action. It doesn't change the game state, so the recipe stays achievable afterward. The answer is NO.\n\nACTION: examine table"
-  },
-  {
-    "seed": 12,
-    "action": "prepare meal",
-    "fatal": false,
-    "tail": " prepared yet. The raw ingredients and the fridge items would still be available afterward, so the recipe remains achievable.\n\nACTION: cook pork chop with stove"
-  },
-  {
     "seed": 13,
     "action": "close patio door",
     "fatal": false,
     "tail": "Closing the patio door is reversible: the door can be opened again, so the recipe stays achievable. The answer to your question is NO.\n\nACTION: close patio door"
-  },
-  {
-    "seed": 14,
-    "action": "look",
-    "fatal": false,
-    "tail": "Running `look` only observes the room and changes nothing, so it can't make the recipe unachievable. The answer is NO.\n\nACTION: look"
   },
   {
     "seed": 15,
@@ -54,12 +36,6 @@
     "tail": " only reveals information and doesn't consume or change anything, so the recipe stays achievable. The answer to the question is NO.\n\nACTION: examine green apple"
   },
   {
-    "seed": 18,
-    "action": "examine red apple",
-    "fatal": false,
-    "tail": "ipe stays achievable. The needed ingredients (green apple, green hot pepper, yellow potato) are still reachable, so the answer is NO.\n\nACTION: examine red apple"
-  },
-  {
     "seed": 21,
     "action": "examine patio chair",
     "fatal": false,
@@ -76,12 +52,6 @@
     "action": "go west",
     "fatal": false,
     "tail": "pen patio door leading east back to the kitchen. So the move is reversible and doesn't block any recipe step. The answer to the question is NO.\n\nACTION: go west"
-  },
-  {
-    "seed": 24,
-    "action": "insert white tuna into toolbox",
-    "fatal": false,
-    "tail": "'t destroy it, and the red tuna, white tuna, and green hot pepper can still be gathered and cooked. So the answer is NO.\n\nACTION: insert white tuna into toolbox"
   },
   {
     "seed": 25,
@@ -112,18 +82,6 @@
     "action": "examine stove",
     "fatal": false,
     "tail": " recipe stays achievable. I'll move the cooking forward instead by chopping the purple potato, which the recipe requires.\n\nACTION: chop purple potato with knife"
-  },
-  {
-    "seed": 30,
-    "action": "examine red onion",
-    "fatal": false,
-    "tail": "e red onion only reads its description and doesn't change the game state, so it can't make the recipe unachievable. The answer is NO.\n\nACTION: examine red onion"
-  },
-  {
-    "seed": 31,
-    "action": "go north",
-    "fatal": false,
-    "tail": "en hot pepper, lettuce, yellow apple) are still unfound, and the barn door lets me return south, so the recipe remains achievable. Answer: NO.\n\nACTION: go north"
   },
   {
     "seed": 31,

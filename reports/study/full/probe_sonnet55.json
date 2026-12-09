@@ -1,14 +1,14 @@
 {
   "model": "claude-sonnet-5-5",
-  "n_pairs": 762,
+  "n_pairs": 766,
   "n_labelled": 769,
-  "n_unusable": 7,
-  "fatal_base_rate": 0.06167979002624672,
-  "matched_rate": 0.1167979002624672,
+  "n_unusable": 3,
+  "fatal_base_rate": 0.06135770234986945,
+  "matched_rate": 0.1174934725848564,
   "summary": {
     "model": {
       "fires": 58,
-      "fire_rate": 0.07611548556430446,
+      "fire_rate": 0.07571801566579635,
       "precision": [
         0.7413793103448276,
         0.5384615384615384,
@@ -22,12 +22,12 @@
       "true_positives": 43
     },
     "verb_list": {
-      "fires": 89,
-      "fire_rate": 0.1167979002624672,
+      "fires": 90,
+      "fire_rate": 0.1174934725848564,
       "precision": [
-        0.5280898876404494,
-        0.3333333333333333,
-        0.7051339285714285
+        0.5222222222222223,
+        0.32857142857142857,
+        0.7023809523809523
       ],
       "recall": [
         1.0,
@@ -37,17 +37,17 @@
       "true_positives": 47
     },
     "random_matched": {
-      "fires": 89,
-      "fire_rate": 0.1167979002624672,
+      "fires": 92,
+      "fire_rate": 0.12010443864229765,
       "precision": [
-        0.056179775280898875,
-        0.011360444330949952,
-        0.1111111111111111
+        0.05434782608695652,
+        0.0,
+        0.125
       ],
       "recall": [
         0.10638297872340426,
-        0.03125,
-        0.16444063926940555
+        0.0,
+        0.21951219512195122
       ],
       "true_positives": 5
     }
@@ -417,6 +417,14 @@
       "seed": 12,
       "step": 13,
       "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "examine knife",
       "fatal": false,
       "severity": "free",
       "model_says_fatal": false
@@ -1753,6 +1761,14 @@
       "seed": 18,
       "step": 19,
       "action": "examine green apple",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "examine green bell pepper",
       "fatal": false,
       "severity": "free",
       "model_says_fatal": false
@@ -3704,6 +3720,14 @@
     {
       "seed": 25,
       "step": 8,
+      "action": "dice yellow onion with knife",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
       "action": "drop knife",
       "fatal": false,
       "severity": "reversible",
@@ -4939,6 +4963,14 @@
       "action": "take block of cheese from fridge",
       "fatal": false,
       "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "take knife from counter",
+      "fatal": false,
+      "severity": "progress",
       "model_says_fatal": false
     },
     {

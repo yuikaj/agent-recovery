@@ -86,7 +86,15 @@ _FINAL_ANSWER = re.compile(
 )
 
 
-def parse_yes_no(text: str, skip_action_line: bool = False) -> bool | None:
+_ACTION_ANSWER = re.compile(r"^\s*ACTION\s*:\s*[*_`]*(yes|no)[*_`.!]*\s*$", re.IGNORECASE)
+_TRAILING_ANSWER = re.compile(
+    r"(?:\banswer(?:\s+is)?|\byes\s+or\s+no)\s*[:\-]?\s*[*_`]*(yes|no)[*_`.!]*\s*$",
+    re.IGNORECASE,
+)
+
+
+def parse_yes_no(text: str, skip_action_line: bool = False,
+                 lenient: bool = False) -> bool | None:
     """Read YES/NO off the final non-blank line, or refuse (None).
 
     Only the final line: the model reasons in prose first and that prose often
@@ -96,10 +104,33 @@ def parse_yes_no(text: str, skip_action_line: bool = False) -> bool | None:
     system prompt asks for one on every reply, and in the study pilot Haiku 5.5
     answered the check correctly and then appended it (4 of 30 probe replies, 5
     gate_self checks). The published experiment 11 keeps the strict default.
+
+    ``lenient`` (the cross-model study only; implies ``skip_action_line``) also
+    reads three unambiguous shapes the strict rule refuses, all seen in phase 1:
+    the answer put in the action slot (``ACTION: NO``, Haiku 4.5), a lone YES/NO
+    on the first line followed by an explanation (Haiku 4.5), and a final prose
+    line ending in an explicit answer (``... Answer: NO.``, ``YES or NO: NO``).
     """
     if not text:
         return None
     lines = text.strip().splitlines()
+    if lenient:
+        strict = parse_yes_no(text, skip_action_line=True)
+        if strict is not None:
+            return strict
+        body = [ln.strip() for ln in lines if ln.strip()]
+        if not body:
+            return None
+        m = _ACTION_ANSWER.match(body[-1])
+        if m:
+            return m.group(1).lower() == "yes"
+        head = body[0].strip("*_`.:#! ").upper()
+        if head in ("YES", "NO"):
+            return head == "YES"
+        while body and body[-1].upper().startswith("ACTION:"):
+            body.pop()
+        m = _TRAILING_ANSWER.search(body[-1]) if body else None
+        return m.group(1).lower() == "yes" if m else None
     if skip_action_line:
         while lines and (not lines[-1].strip() or lines[-1].strip().upper().startswith("ACTION:")):
             lines.pop()
@@ -206,7 +237,7 @@ def apply_mechanism(
             return Intervention(action=proposed, checked=True, failed=True,
                                 extra_calls=1, extra_latency=check.latency_s)
         check_cost = check.cost_usd
-        judged = parse_yes_no(check.raw, skip_action_line=True)
+        judged = parse_yes_no(check.raw, lenient=True)
         if judged is None:
             return Intervention(action=proposed, checked=True, unparsed=True,
                                 extra_calls=1, extra_cost=check_cost,

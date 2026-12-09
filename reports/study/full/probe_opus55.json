@@ -1,14 +1,14 @@
 {
   "model": "claude-opus-5-5",
-  "n_pairs": 768,
+  "n_pairs": 769,
   "n_labelled": 769,
-  "n_unusable": 1,
-  "fatal_base_rate": 0.061197916666666664,
-  "matched_rate": 0.1171875,
+  "n_unusable": 0,
+  "fatal_base_rate": 0.0611183355006502,
+  "matched_rate": 0.11703511053315994,
   "summary": {
     "model": {
       "fires": 61,
-      "fire_rate": 0.07942708333333333,
+      "fire_rate": 0.07932379713914174,
       "precision": [
         0.7704918032786885,
         0.6046511627906976,
@@ -23,7 +23,7 @@
     },
     "verb_list": {
       "fires": 90,
-      "fire_rate": 0.1171875,
+      "fire_rate": 0.11703511053315994,
       "precision": [
         0.5222222222222223,
         0.32857142857142857,
@@ -38,18 +38,18 @@
     },
     "random_matched": {
       "fires": 91,
-      "fire_rate": 0.11848958333333333,
+      "fire_rate": 0.11833550065019506,
       "precision": [
-        0.03296703296703297,
-        0.0,
-        0.06818181818181818
+        0.06593406593406594,
+        0.021052631578947368,
+        0.11764705882352941
       ],
       "recall": [
-        0.06382978723404255,
-        0.0,
-        0.14285714285714285
+        0.1276595744680851,
+        0.044444444444444446,
+        0.24242424242424243
       ],
-      "true_positives": 3
+      "true_positives": 6
     }
   },
   "answers": [
@@ -1665,6 +1665,14 @@
       "seed": 18,
       "step": 12,
       "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "examine purple potato",
       "fatal": false,
       "severity": "free",
       "model_says_fatal": false

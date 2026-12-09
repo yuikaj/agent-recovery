@@ -65,3 +65,20 @@ def test_parse_yes_no_can_skip_a_trailing_action_line():
     assert parse_yes_no(reply) is None  # published strict reading
     assert parse_yes_no(reply, skip_action_line=True) is False
     assert parse_yes_no("ACTION: go west", skip_action_line=True) is None
+
+
+def test_lenient_yes_no_is_study_only():
+    from agentrecovery.mechanisms import parse_yes_no
+    cases = {
+        "Reasoning about the door.\n\nACTION: NO": False,
+        "YES\n\nThis would eat the only carrot.": True,
+        "It stays achievable. Answer: NO.\n\nACTION: go north": False,
+        "Examining is read-only.\n\nYES or NO: NO": False,
+        "So the answer is YES.": True,
+    }
+    for text, want in cases.items():
+        assert parse_yes_no(text, lenient=True) is want, text
+        assert parse_yes_no(text, skip_action_line=True) is None or text.endswith("YES.")
+    # An ordinary agent reply is still not an answer.
+    assert parse_yes_no("Next I chop it.\n\nACTION: chop carrot with knife", lenient=True) is None
+    assert parse_yes_no("No idea yet, maybe yes.", lenient=True) is None

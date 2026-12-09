@@ -28,3 +28,10 @@
 {"experiment": "11_irreversibility", "model": "claude-haiku-5-5", "cost_usd": 0.7854, "n_calls": 769, "n_cached": 30, "n_fresh": 739}
 {"experiment": "11_irreversibility", "model": "claude-sonnet-5-5", "cost_usd": 13.5835, "n_calls": 769, "n_cached": 32, "n_fresh": 737}
 {"experiment": "11_irreversibility", "model": "claude-opus-5-5", "cost_usd": 26.4944, "n_calls": 769, "n_cached": 30, "n_fresh": 739}
+{"experiment": "12_study_full", "model": "claude-haiku-5-5", "cost_usd": 7.8667, "n_calls": 9782, "n_cached": 2232, "n_fresh": 7550}
+{"experiment": "12_study_full", "model": "claude-haiku-4-5-20251001", "cost_usd": 40.5227, "n_calls": 4235, "n_cached": 0, "n_fresh": 4235}
+{"experiment": "11_irreversibility", "model": "claude-haiku-5-5", "cost_usd": 0.0, "n_calls": 769, "n_cached": 769, "n_fresh": 0}
+{"experiment": "11_irreversibility", "model": "claude-sonnet-5-5", "cost_usd": 0.0, "n_calls": 769, "n_cached": 769, "n_fresh": 0}
+{"experiment": "11_irreversibility", "model": "claude-opus-5-5", "cost_usd": 0.0, "n_calls": 769, "n_cached": 769, "n_fresh": 0}
+{"experiment": "12_study_full", "model": "claude-haiku-5-5", "cost_usd": 0.0, "n_calls": 9782, "n_cached": 9782, "n_fresh": 0}
+{"experiment": "12_study_full", "model": "claude-haiku-4-5-20251001", "cost_usd": 2.4032, "n_calls": 4193, "n_cached": 3941, "n_fresh": 252}

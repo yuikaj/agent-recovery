@@ -175,7 +175,7 @@ def _analyse(pool: list[dict], specs) -> None:
             if completion.error:
                 continue
             verdict = parse_yes_no(completion.raw,
-                                   skip_action_line=bool(ARGS and ARGS.study_parse))
+                                   lenient=bool(ARGS and ARGS.study_parse))
             if verdict is None:
                 unusable.append({"seed": item["seed"], "action": item["action"],
                                  "fatal": item["fatal"],
