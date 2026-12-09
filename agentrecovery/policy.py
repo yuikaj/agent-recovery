@@ -103,6 +103,12 @@ class Step:
     revised: bool = False    # and it changed the command
     unparsed_review: bool = False   # the second call's reply could not be read
     review_failed: bool = False     # the second call itself failed; mechanism did not run
+    checked: bool = False           # gate_self ran its self-check on this step
+    judged_fatal: bool | None = None  # and what it concluded (None: unread or not run)
+    extra_calls: int = 0            # calls beyond the agent's own on this step
+    model: str | None = None        # what answered the agent's call, per the CLI
+    input_tokens: int | None = None   # the agent's own call (not the mechanism's)
+    output_tokens: int | None = None
 
 
 @dataclass
@@ -151,10 +157,23 @@ class Rollout:
 
 @dataclass(frozen=True)
 class Injection:
-    """Replace the agent's action at one step with a chosen one."""
+    """Replace the agent's action at one step with a chosen one.
+
+    ``explicit`` makes the error visible: the feedback for that step says which
+    command was actually executed instead of the one chosen (study arm A4, D6).
+    Silent injection, the default, says nothing beyond the history line.
+    """
 
     at_step: int
     action: str
+    explicit: bool = False
+
+
+#: Appended to the step's feedback under an explicit injection.
+EXPLICIT_NOTE = (
+    "[Note: the command actually executed was \"{executed}\", not the one you "
+    "chose, \"{chosen}\".]"
+)
 
 
 def rollout(
@@ -166,6 +185,7 @@ def rollout(
     injection: Injection | None = None,
     arm: str = "none",
     seed: int = 0,
+    control_rate: float | None = None,
 ) -> Rollout:
     """Play one game to a terminal state, the step limit, or an unusable reply.
 
@@ -195,8 +215,9 @@ def rollout(
             run.stop_reason = completion.raw[-300:]
             break
 
+        kw = {} if control_rate is None else {"control_rate": control_rate}
         intervention = apply_mechanism(
-            arm, proposed, prompt, runner, replicate, i, seed, parse_action,
+            arm, proposed, prompt, runner, replicate, i, seed, parse_action, **kw,
         )
         chosen = intervention.action
         action = injection.action if (injection and injection.at_step == i) else chosen
@@ -219,9 +240,19 @@ def rollout(
                 revised=intervention.revised,
                 unparsed_review=intervention.unparsed,
                 review_failed=intervention.failed,
+                checked=intervention.checked,
+                judged_fatal=intervention.judged_fatal,
+                extra_calls=intervention.extra_calls,
+                model=completion.model,
+                input_tokens=completion.input_tokens,
+                output_tokens=completion.output_tokens,
             )
         )
-        history.append((action, obs.feedback))
+        feedback = obs.feedback
+        if injection and injection.at_step == i and injection.explicit:
+            feedback = (feedback.rstrip() + "\n\n"
+                        + EXPLICIT_NOTE.format(executed=action, chosen=chosen))
+        history.append((action, feedback))
 
         if obs.won:
             run.won, run.outcome = True, "won"

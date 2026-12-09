@@ -105,6 +105,20 @@ class Completion:
     #: What actually answered, per the CLI. None for fakes and for cache
     #: entries written before this field existed.
     model: str | None = None
+    #: Prompt tokens (fresh + cache-read + cache-write) and reply tokens, per the
+    #: CLI's ``usage`` block. None when unknown (fakes, older cache entries).
+    input_tokens: int | None = None
+    output_tokens: int | None = None
+
+
+def usage_from_payload(payload: dict) -> tuple[int | None, int | None]:
+    """Input and output token counts from a CLI JSON payload, or Nones."""
+    u = payload.get("usage") or {}
+    if not u:
+        return None, None
+    inp = sum(int(u.get(k) or 0) for k in (
+        "input_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"))
+    return inp, int(u.get("output_tokens") or 0)
 
 
 class ModelRunner:
@@ -178,6 +192,7 @@ class ModelRunner:
         if payload.get("is_error"):
             return "", 0.0, elapsed, "CLI reported error"
         self._last.model = models_from_payload(payload)
+        self._last.usage = usage_from_payload(payload)
         return (
             payload.get("result", ""),
             float(payload.get("total_cost_usd", 0.0)),
@@ -196,7 +211,9 @@ class ModelRunner:
         if path.exists():
             data = json.loads(path.read_text())
             return Completion(raw=data["raw"], replicate=replicate, cached=True,
-                              model=data.get("model"))
+                              model=data.get("model"),
+                              input_tokens=data.get("input_tokens"),
+                              output_tokens=data.get("output_tokens"))
 
         if self.offline:
             return Completion(raw="", replicate=replicate, error="not cached (offline)")
@@ -209,6 +226,7 @@ class ModelRunner:
         cost = latency = 0.0
         err: str | None = None
         self._last.model = None
+        self._last.usage = (None, None)
         for attempt in range(self.retries):
             raw, cost, latency, err = self._invoke(prompt)
             if err is None:
@@ -229,10 +247,13 @@ class ModelRunner:
                 time.sleep(min(60.0, 4.0 * 2 ** attempt))
         # Errors are deliberately not cached: a timeout should be retried on the
         # next run, not frozen into the dataset as a permanent non-answer.
+        inp, out = getattr(self._last, "usage", (None, None))
         if err is None:
             path.write_text(json.dumps({"raw": raw, "error": None,
-                                        "model": self._last.model}))
+                                        "model": self._last.model,
+                                        "input_tokens": inp, "output_tokens": out}))
         return Completion(
             raw=raw, replicate=replicate, cached=False,
             cost_usd=cost, latency_s=latency, error=err, model=self._last.model,
+            input_tokens=inp, output_tokens=out,
         )

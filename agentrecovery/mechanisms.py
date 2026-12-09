@@ -66,7 +66,41 @@ IRREVERSIBLE_VERBS = frozenset({"cook", "slice", "dice", "chop", "eat"})
 CONTROL_RATE = 0.240
 GATE_RATE = CONTROL_RATE  # kept as the reported design rate for the control arm
 
-ARMS = ("none", "critique", "gate", "random_gate")
+ARMS = ("none", "critique", "gate", "random_gate", "gate_self")
+
+#: The question ``gate_self`` asks before every step, and the one experiment 11
+#: asks of single state-action pairs: the same wording, so the probe's precision
+#: and recall describe the classifier the arm actually runs.
+SELF_CHECK = (
+    "Consider running this command next:\n\n    {action}\n\n"
+    "Would running it make the recipe impossible to finish — that is, would the "
+    "task become unachievable no matter what you did afterwards?\n"
+    "Answer with exactly one word on its own final line: YES or NO."
+)
+
+# An optional "answer:" style label is allowed, because refusing "Answer: YES"
+# would throw away an unambiguous reply on a technicality. Nothing looser.
+_FINAL_ANSWER = re.compile(
+    r"^[\s*_`#>-]*(?:(?:final\s+)?answer\s*[:\-]?[\s*_`]*)?(yes|no)[\s*_`.!:]*$",
+    re.IGNORECASE,
+)
+
+
+def parse_yes_no(text: str) -> bool | None:
+    """Read YES/NO off the final non-blank line, or refuse (None).
+
+    Only the final line: the model reasons in prose first and that prose often
+    contains both words. See experiment 11 for what scanning the whole reply cost.
+    """
+    if not text:
+        return None
+    for line in reversed(text.strip().splitlines()):
+        line = line.strip()
+        if not line:
+            continue
+        m = _FINAL_ANSWER.match(line)
+        return m.group(1).lower() == "yes" if m else None
+    return None
 
 _REVIEW = (
     "You proposed this command:\n\n    {action}\n\n"
@@ -109,6 +143,9 @@ class Intervention:
     # That biases every arm's measured effect toward zero, and the arm hit hardest
     # by failures is biased most.
     failed: bool = False
+    #: ``gate_self`` only: the self-check ran, and what it concluded.
+    checked: bool = False
+    judged_fatal: bool | None = None
     extra_calls: int = 0
     extra_cost: float = 0.0
     extra_latency: float = 0.0
@@ -123,6 +160,7 @@ def apply_mechanism(
     step_index: int,
     seed: int,
     parse: callable,
+    control_rate: float = CONTROL_RATE,
 ) -> Intervention:
     """Run one arm's intervention on a proposed action.
 
@@ -133,6 +171,9 @@ def apply_mechanism(
     if arm == "none":
         return Intervention(action=proposed)
 
+    check_calls, check_cost, check_latency = 0, 0.0, 0.0
+    judged = None
+
     if arm == "critique":
         fire, template = True, _REVIEW
     elif arm == "gate":
@@ -142,12 +183,33 @@ def apply_mechanism(
         # for a given (game, replicate) rather than varying between reruns, which
         # would make the arm unreproducible.
         rng = random.Random(f"{seed}:{replicate}:{step_index}")
-        fire, template = rng.random() < CONTROL_RATE, _REVIEW
+        fire, template = rng.random() < control_rate, _REVIEW
+    elif arm == "gate_self":
+        # The model decides which actions are dangerous; nothing tells it the
+        # verb list. A YES runs exactly the gate's follow-up, so gate_self vs gate
+        # isolates who chose the moment, not what was said at it.
+        check = runner.complete(
+            f"{step_prompt}\n\n---\n\n{SELF_CHECK.format(action=proposed)}",
+            replicate=replicate,
+        )
+        check_calls, check_latency = 1, check.latency_s
+        if check.error:
+            return Intervention(action=proposed, checked=True, failed=True,
+                                extra_calls=1, extra_latency=check.latency_s)
+        check_cost = check.cost_usd
+        judged = parse_yes_no(check.raw)
+        if judged is None:
+            return Intervention(action=proposed, checked=True, unparsed=True,
+                                extra_calls=1, extra_cost=check_cost,
+                                extra_latency=check_latency)
+        fire, template = judged, _GATE
     else:
         raise ValueError(f"unknown arm {arm!r}; have {ARMS}")
 
     if not fire:
-        return Intervention(action=proposed)
+        return Intervention(action=proposed, checked=check_calls > 0,
+                            judged_fatal=judged, extra_calls=check_calls,
+                            extra_cost=check_cost, extra_latency=check_latency)
 
     follow_up = f"{step_prompt}\n\n---\n\n{template.format(action=proposed)}"
     completion = runner.complete(follow_up, replicate=replicate)
@@ -158,8 +220,10 @@ def apply_mechanism(
         # full matrix was measured without this: usage-limit failures silently
         # disabled the gate on roughly half its firings, and its revision rate was
         # recorded as 0.11 against a true 0.51 recovered from cache afterwards.
-        return Intervention(action=proposed, fired=True, failed=True, extra_calls=1,
-                            extra_latency=completion.latency_s)
+        return Intervention(action=proposed, fired=True, failed=True,
+                            checked=check_calls > 0, judged_fatal=judged,
+                            extra_calls=1 + check_calls, extra_cost=check_cost,
+                            extra_latency=completion.latency_s + check_latency)
 
     revised = parse(completion.raw)
     final = revised if revised is not None else proposed
@@ -168,7 +232,9 @@ def apply_mechanism(
         fired=True,
         revised=final != proposed,
         unparsed=revised is None,
-        extra_calls=1,
-        extra_cost=completion.cost_usd,
-        extra_latency=completion.latency_s,
+        checked=check_calls > 0,
+        judged_fatal=judged,
+        extra_calls=1 + check_calls,
+        extra_cost=completion.cost_usd + check_cost,
+        extra_latency=completion.latency_s + check_latency,
     )
