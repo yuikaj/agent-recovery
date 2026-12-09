@@ -266,7 +266,7 @@ def _analyse(pool: list[dict], specs) -> None:
           f"   verb-list fire rate: {matched_rate:.3f}")
     print(f"calls {spend['calls']} ({spend['cached']} cached)  cost ${spend['cost']:.2f}")
     record(ROOT / "reports" / "spend.jsonl", "11_irreversibility",
-           spend["calls"], spend["cached"], spend["cost"])
+           runner.config.model, spend["cost"], spend["calls"], spend["cached"])
 
     out = ROOT / "reports" / "11_irreversibility.json"
     out.write_text(json.dumps({

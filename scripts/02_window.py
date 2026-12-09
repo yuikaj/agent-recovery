@@ -65,7 +65,8 @@ def main() -> None:
         cost = sum(r.cost_usd for r in runs)
         calls = sum(r.n_steps for r in runs)
         cached = sum(1 for r in runs for st in r.steps if st.cached)
-        record(ROOT / "reports" / "spend.jsonl", f"02_window_{window}", calls, cached, cost)
+        record(ROOT / "reports" / "spend.jsonl", f"02_window_{window}",
+               runner.config.model, cost, calls, cached)
         summary[window] = {
             "success": [we, wl, wh], "self_destruct": [fe, fl, fh],
             "outcomes": dict(outcomes), "non_game_stops": len(bad),

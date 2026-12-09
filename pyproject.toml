@@ -3,7 +3,9 @@ name = "agent-recovery"
 version = "0.1.0"
 description = "Error propagation and recovery in long-horizon agents"
 requires-python = ">=3.11"
-dependencies = ["textworld>=1.7.0", "jericho>=3.3.1"]
+# notproven is installed from the sibling checkout first (see README), not
+# from an index.
+dependencies = ["textworld>=1.7.0", "jericho>=3.3.1", "notproven>=0.1.0.dev0"]
 
 [project.optional-dependencies]
 dev = ["pytest"]

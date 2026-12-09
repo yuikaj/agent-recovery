@@ -8,34 +8,17 @@ companion `rag-evidence` project.
 
 An append-only log cannot be rewritten by a later run. The total is whatever the
 log sums to.
+
+The implementation now comes from ``notproven``, shared with the sibling
+projects, so every entry also records the model that was asked. The entries
+this project wrote before the move used a shorter schema (``calls`` /
+``cached`` / ``live``, no model); they were converted once, one row for one row
+with the cost untouched, and the model filled in from ``DEFAULT_MODEL``, the
+only model any script here had ever been run with.
 """
 
 from __future__ import annotations
 
-import json
-from pathlib import Path
+from notproven.ledger import by_experiment, format_total, read, record, total
 
-
-def record(path: str | Path, experiment: str, calls: int, cached: int, cost_usd: float) -> None:
-    p = Path(path)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    with p.open("a") as fh:
-        fh.write(json.dumps({
-            "experiment": experiment,
-            "calls": calls,
-            "cached": cached,
-            "live": calls - cached,
-            "cost_usd": round(cost_usd, 4),
-        }) + "\n")
-
-
-def total(path: str | Path) -> dict:
-    p = Path(path)
-    if not p.exists():
-        return {"calls": 0, "live": 0, "cost_usd": 0.0}
-    rows = [json.loads(line) for line in p.read_text().splitlines() if line.strip()]
-    return {
-        "calls": sum(r["calls"] for r in rows),
-        "live": sum(r["live"] for r in rows),
-        "cost_usd": round(sum(r["cost_usd"] for r in rows), 4),
-    }
+__all__ = ["record", "total", "by_experiment", "format_total", "read"]

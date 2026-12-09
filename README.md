@@ -265,6 +265,7 @@ taken to find out by running the arm.
 
 ```bash
 uv venv --python 3.11 .venv
+uv pip install --python .venv/bin/python -e ../notproven   # sibling checkout, not PyPI
 uv pip install --python .venv/bin/python -e ".[dev]"   # NOT --only-binary: jericho compiles
 .venv/bin/python -m pytest -q
 

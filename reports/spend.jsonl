@@ -1,20 +1,20 @@
-{"experiment": "01_noise_floor", "calls": 317, "cached": 0, "live": 317, "cost_usd": 1.8752}
-{"experiment": "01_noise_floor", "calls": 784, "cached": 318, "live": 466, "cost_usd": 3.2756}
-{"experiment": "02_window_10", "calls": 784, "cached": 784, "live": 0, "cost_usd": 0.0}
-{"experiment": "02_window_45", "calls": 690, "cached": 328, "live": 362, "cost_usd": 4.0318}
-{"experiment": "04_baseline", "calls": 2824, "cached": 784, "live": 2040, "cost_usd": 13.647}
-{"experiment": "04_baseline", "calls": 2989, "cached": 2824, "live": 165, "cost_usd": 1.3139}
-{"experiment": "05_mechanisms_pilot", "calls": 974, "cached": 493, "live": 481, "cost_usd": 3.643}
-{"experiment": "05_mechanisms", "calls": 9396, "cached": 6253, "live": 3143, "cost_usd": 17.1817}
-{"experiment": "05_mechanisms_offline", "calls": 10370, "cached": 7621, "live": 2749, "cost_usd": 0.0}
-{"experiment": "05_mechanisms", "calls": 10501, "cached": 7540, "live": 2961, "cost_usd": 2.7986}
-{"experiment": "10_injection", "calls": 1994, "cached": 999, "live": 995, "cost_usd": 7.6169}
-{"experiment": "10_injection", "calls": 1994, "cached": 1994, "live": 0, "cost_usd": 0.0}
-{"experiment": "10_injection", "calls": 1994, "cached": 1994, "live": 0, "cost_usd": 0.0}
-{"experiment": "04_baseline", "calls": 2989, "cached": 2989, "live": 0, "cost_usd": 0.0}
-{"experiment": "05_mechanisms", "calls": 10501, "cached": 7724, "live": 2777, "cost_usd": 0.0}
-{"experiment": "05_mechanisms", "calls": 10501, "cached": 7724, "live": 2777, "cost_usd": 0.0}
-{"experiment": "11_irreversibility", "calls": 769, "cached": 0, "live": 769, "cost_usd": 5.6943}
-{"experiment": "11_irreversibility", "calls": 769, "cached": 633, "live": 136, "cost_usd": 1.7264}
-{"experiment": "11_irreversibility", "calls": 769, "cached": 769, "live": 0, "cost_usd": 0.0}
-{"experiment": "11_irreversibility", "calls": 769, "cached": 769, "live": 0, "cost_usd": 0.0}
+{"experiment": "01_noise_floor", "model": "claude-haiku-4-5-20251001", "cost_usd": 1.8752, "n_calls": 317, "n_cached": 0, "n_fresh": 317, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "01_noise_floor", "model": "claude-haiku-4-5-20251001", "cost_usd": 3.2756, "n_calls": 784, "n_cached": 318, "n_fresh": 466, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "02_window_10", "model": "claude-haiku-4-5-20251001", "cost_usd": 0.0, "n_calls": 784, "n_cached": 784, "n_fresh": 0, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "02_window_45", "model": "claude-haiku-4-5-20251001", "cost_usd": 4.0318, "n_calls": 690, "n_cached": 328, "n_fresh": 362, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "04_baseline", "model": "claude-haiku-4-5-20251001", "cost_usd": 13.647, "n_calls": 2824, "n_cached": 784, "n_fresh": 2040, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "04_baseline", "model": "claude-haiku-4-5-20251001", "cost_usd": 1.3139, "n_calls": 2989, "n_cached": 2824, "n_fresh": 165, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "05_mechanisms_pilot", "model": "claude-haiku-4-5-20251001", "cost_usd": 3.643, "n_calls": 974, "n_cached": 493, "n_fresh": 481, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "05_mechanisms", "model": "claude-haiku-4-5-20251001", "cost_usd": 17.1817, "n_calls": 9396, "n_cached": 6253, "n_fresh": 3143, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "05_mechanisms_offline", "model": "claude-haiku-4-5-20251001", "cost_usd": 0.0, "n_calls": 10370, "n_cached": 7621, "n_fresh": 2749, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "05_mechanisms", "model": "claude-haiku-4-5-20251001", "cost_usd": 2.7986, "n_calls": 10501, "n_cached": 7540, "n_fresh": 2961, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "10_injection", "model": "claude-haiku-4-5-20251001", "cost_usd": 7.6169, "n_calls": 1994, "n_cached": 999, "n_fresh": 995, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "10_injection", "model": "claude-haiku-4-5-20251001", "cost_usd": 0.0, "n_calls": 1994, "n_cached": 1994, "n_fresh": 0, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "10_injection", "model": "claude-haiku-4-5-20251001", "cost_usd": 0.0, "n_calls": 1994, "n_cached": 1994, "n_fresh": 0, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "04_baseline", "model": "claude-haiku-4-5-20251001", "cost_usd": 0.0, "n_calls": 2989, "n_cached": 2989, "n_fresh": 0, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "05_mechanisms", "model": "claude-haiku-4-5-20251001", "cost_usd": 0.0, "n_calls": 10501, "n_cached": 7724, "n_fresh": 2777, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "05_mechanisms", "model": "claude-haiku-4-5-20251001", "cost_usd": 0.0, "n_calls": 10501, "n_cached": 7724, "n_fresh": 2777, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "11_irreversibility", "model": "claude-haiku-4-5-20251001", "cost_usd": 5.6943, "n_calls": 769, "n_cached": 0, "n_fresh": 769, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "11_irreversibility", "model": "claude-haiku-4-5-20251001", "cost_usd": 1.7264, "n_calls": 769, "n_cached": 633, "n_fresh": 136, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "11_irreversibility", "model": "claude-haiku-4-5-20251001", "cost_usd": 0.0, "n_calls": 769, "n_cached": 769, "n_fresh": 0, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}
+{"experiment": "11_irreversibility", "model": "claude-haiku-4-5-20251001", "cost_usd": 0.0, "n_calls": 769, "n_cached": 769, "n_fresh": 0, "note": "converted from the pre-notproven schema; model inferred from DEFAULT_MODEL"}

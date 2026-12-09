@@ -212,7 +212,7 @@ def main() -> None:
 
     print(f"\ncalls {spend['calls']} ({spend['cached']} cached)  cost ${spend['cost']:.2f}")
     record(ROOT / "reports" / "spend.jsonl", "10_injection",
-           spend["calls"], spend["cached"], spend["cost"])
+           runner.config.model, spend["cost"], spend["calls"], spend["cached"])
     out = ROOT / "reports" / "10_injection.json"
     out.write_text(json.dumps({
         "depths": list(DEPTHS), "n": len(results),

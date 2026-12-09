@@ -88,7 +88,8 @@ def main() -> None:
     calls = sum(r.n_steps for r in runs)
     cached = sum(1 for r in runs for st in r.steps if st.cached)
     cost = sum(r.cost_usd for r in runs)
-    record(ROOT / "reports" / "spend.jsonl", "04_baseline", calls, cached, cost)
+    record(ROOT / "reports" / "spend.jsonl", "04_baseline",
+           runner.config.model, cost, calls, cached)
     print(f"\ncalls {calls} ({cached} cached)  cost ${cost:.2f}")
 
     (ROOT / "reports" / "04_baseline.json").write_text(json.dumps({

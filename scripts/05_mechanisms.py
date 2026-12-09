@@ -48,7 +48,6 @@ def paired_difference(runs_a, runs_b, keys, outcome_fn, seed=0):
 
     Dropping the pair rather than the single run keeps the comparison paired.
     """
-    import random
     from collections import defaultdict
 
     def contaminated(run):
@@ -65,18 +64,10 @@ def paired_difference(runs_a, runs_b, keys, outcome_fn, seed=0):
     by_game = defaultdict(list)
     for k in keys:
         by_game[k[0]].append(outcome_fn(runs_b[k]) - outcome_fn(runs_a[k]))
-    games = sorted(by_game)   # never insertion order; see stats.clustered_bootstrap
-    flat = [v for g in games for v in by_game[g]]
-    point = sum(flat) / len(flat)
-    rng = random.Random(seed)
-    draws = []
-    for _ in range(10_000):
-        sample = []
-        for _ in range(len(games)):
-            sample.extend(by_game[games[rng.randrange(len(games))]])
-        draws.append(sum(sample) / len(sample))
-    draws.sort()
-    return point, draws[250], draws[9750], len(dropped)
+    values = [v for g in by_game for v in by_game[g]]
+    clusters = [g for g in by_game for _ in by_game[g]]
+    point, lo, hi = clustered_bootstrap(values, clusters, seed=seed)
+    return point, lo, hi, len(dropped)
 
 
 def main() -> None:
@@ -198,7 +189,7 @@ def main() -> None:
     tag = "05_mechanisms_pilot" if pilot else "05_mechanisms"
     if offline:
         tag += "_offline"
-    record(ROOT / "reports" / "spend.jsonl", tag, calls, cached, cost)
+    record(ROOT / "reports" / "spend.jsonl", tag, runner.config.model, cost, calls, cached)
     print(f"\ncalls {calls} ({cached} cached)  cost ${cost:.2f}")
 
     out = ROOT / "reports" / f"{tag}.json"
