@@ -36,3 +36,4 @@
 {"experiment": "12_study_full", "model": "claude-haiku-5-5", "cost_usd": 0.0, "n_calls": 9782, "n_cached": 9782, "n_fresh": 0}
 {"experiment": "12_study_full", "model": "claude-haiku-4-5-20251001", "cost_usd": 2.4032, "n_calls": 4193, "n_cached": 3941, "n_fresh": 252}
 {"experiment": "12_study_full", "model": "claude-sonnet-5-5", "cost_usd": 94.7364, "n_calls": 9863, "n_cached": 3751, "n_fresh": 6112}
+{"experiment": "12_study_full", "model": "claude-opus-5-5", "cost_usd": 214.2578, "n_calls": 12995, "n_cached": 5445, "n_fresh": 7550}
