@@ -62,10 +62,18 @@ nothing while the agent drifts, and shouts only once nothing can be done.
 bootstrap percentiles clustered by game, because replicates on one game are not
 independent evidence.
 
+The intervals were recomputed in December 2026 with
+[notproven](../notproven), the bootstrap shared by the sibling projects, so a
+cross-project comparison uses one resampling procedure. It interpolates
+percentiles where the original took the nearest index, which moved four bounds
+by at most 0.014 (this table's self-destruct lower bound, two in the mechanisms
+table, and the gate − random_gate interval). No point estimate changed and no
+verdict flipped; `tests/test_backfill_notproven.py` checks both.
+
 | | |
 |---|---|
 | success | **0.125** [0.042, 0.225] |
-| self-destruct | **0.717** [0.608, 0.825] |
+| self-destruct | **0.717** [0.600, 0.825] |
 | outcomes | 86 unwinnable, 19 step limit, 15 won |
 | the agent's own steps | 40.5% non-progress (1777 progress, 683 reversible, 409 free, 86 fatal, 34 costly) |
 | fatal actions | `cook` 80, `eat` 5, `slice` 1 |
@@ -112,12 +120,12 @@ games × 3 replicates each, 288 rollouts:
 
 | arm | self-destruct | vs `none` | calls |
 |---|---|---|---|
-| `none` | 0.722 [0.611, 0.833] | — | 1812 |
+| `none` | 0.722 [0.597, 0.833] | — | 1812 |
 | `critique` | 0.708 [0.583, 0.833] | −0.014 [−0.097, +0.083] — crosses zero | 3646 |
-| `random_gate` | 0.764 [0.639, 0.889] | +0.042 [−0.028, +0.111] — crosses zero | 2133 |
+| `random_gate` | 0.764 [0.639, 0.875] | +0.042 [−0.028, +0.111] — crosses zero | 2133 |
 | **`gate`** | **0.486** [0.347, 0.625] | **−0.236 [−0.375, −0.111]** | 2910 |
 
-**`gate` − `random_gate` = −0.278 [−0.403, −0.153].**
+**`gate` − `random_gate` = −0.278 [−0.417, −0.167].**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="reports/figures/arms-dark.png">
