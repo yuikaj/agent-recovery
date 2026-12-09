@@ -30,12 +30,44 @@ from __future__ import annotations
 import hashlib
 import json
 import subprocess
+import threading
 import tempfile
 import time
 from dataclasses import dataclass, asdict
 from pathlib import Path
 
 DEFAULT_MODEL = "claude-haiku-4-5-20251001"
+
+#: Pinned ids for the cross-project study (decided 2026-12-08). Always pass one
+#: of these, never a bare alias: ``haiku`` / ``sonnet`` / ``opus`` on the CLI
+#: now resolve to the 5.5 family, so an alias would silently change the model
+#: relative to the published Haiku 4.5 results. ``haiku45`` is the bridge arm
+#: back to those results. ``DEFAULT_MODEL`` is left as it was so every
+#: published command still reproduces.
+HAIKU45 = "claude-haiku-4-5-20251001"
+HAIKU55 = "claude-haiku-5-5"
+SONNET55 = "claude-sonnet-5-5"
+OPUS55 = "claude-opus-5-5"
+STUDY_MODELS = {"haiku45": HAIKU45, "haiku55": HAIKU55,
+                "sonnet55": SONNET55, "opus55": OPUS55}
+
+
+def resolve_model_name(name: str) -> str:
+    """A study short name to its pinned id; anything else passes through."""
+    return STUDY_MODELS.get(name, name)
+
+
+def models_from_payload(payload: dict) -> str | None:
+    """The model id(s) the CLI says actually answered, comma-joined, or None.
+
+    Read from ``modelUsage`` rather than trusted from the request: the cache is
+    keyed on what was asked for, so this is the only record of what replied.
+    """
+    names = sorted(
+        (stats or {}).get("canonicalModel") or name
+        for name, stats in (payload.get("modelUsage") or {}).items()
+    )
+    return ",".join(names) or None
 
 _USAGE_LIMIT_MARKERS = ("usage limit", "rate limit", "429", "quota", "resets at",
                         "too many requests")
@@ -70,6 +102,9 @@ class Completion:
     cost_usd: float = 0.0
     latency_s: float = 0.0
     error: str | None = None
+    #: What actually answered, per the CLI. None for fakes and for cache
+    #: entries written before this field existed.
+    model: str | None = None
 
 
 class ModelRunner:
@@ -94,6 +129,9 @@ class ModelRunner:
         # gets re-run far more often than it gets run, and re-deriving a number
         # from trajectories already paid for should not cost anything.
         self.offline = offline
+        # Per-thread slot for the resolved model of the call just made, so
+        # ``_invoke`` keeps its return shape (tests substitute fakes for it).
+        self._last = threading.local()
 
     def _cache_path(self, prompt: str, replicate: int) -> Path:
         key = hashlib.sha256(
@@ -139,6 +177,7 @@ class ModelRunner:
             return proc.stdout, 0.0, elapsed, "unparseable CLI output"
         if payload.get("is_error"):
             return "", 0.0, elapsed, "CLI reported error"
+        self._last.model = models_from_payload(payload)
         return (
             payload.get("result", ""),
             float(payload.get("total_cost_usd", 0.0)),
@@ -156,7 +195,8 @@ class ModelRunner:
         path = self._cache_path(prompt, replicate)
         if path.exists():
             data = json.loads(path.read_text())
-            return Completion(raw=data["raw"], replicate=replicate, cached=True)
+            return Completion(raw=data["raw"], replicate=replicate, cached=True,
+                              model=data.get("model"))
 
         if self.offline:
             return Completion(raw="", replicate=replicate, error="not cached (offline)")
@@ -168,6 +208,7 @@ class ModelRunner:
         raw = ""
         cost = latency = 0.0
         err: str | None = None
+        self._last.model = None
         for attempt in range(self.retries):
             raw, cost, latency, err = self._invoke(prompt)
             if err is None:
@@ -189,8 +230,9 @@ class ModelRunner:
         # Errors are deliberately not cached: a timeout should be retried on the
         # next run, not frozen into the dataset as a permanent non-answer.
         if err is None:
-            path.write_text(json.dumps({"raw": raw, "error": None}))
+            path.write_text(json.dumps({"raw": raw, "error": None,
+                                        "model": self._last.model}))
         return Completion(
             raw=raw, replicate=replicate, cached=False,
-            cost_usd=cost, latency_s=latency, error=err,
+            cost_usd=cost, latency_s=latency, error=err, model=self._last.model,
         )
