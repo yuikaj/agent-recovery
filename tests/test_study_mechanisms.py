@@ -58,3 +58,10 @@ def test_usage_from_payload_sums_cached_input():
                                              "output_tokens": 7}})
     assert (inp, out) == (115, 7)
     assert usage_from_payload({}) == (None, None)
+
+
+def test_parse_yes_no_can_skip_a_trailing_action_line():
+    reply = "It stays achievable.\n\nNO\n\nACTION: go west"
+    assert parse_yes_no(reply) is None  # published strict reading
+    assert parse_yes_no(reply, skip_action_line=True) is False
+    assert parse_yes_no("ACTION: go west", skip_action_line=True) is None

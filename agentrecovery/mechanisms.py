@@ -86,15 +86,24 @@ _FINAL_ANSWER = re.compile(
 )
 
 
-def parse_yes_no(text: str) -> bool | None:
+def parse_yes_no(text: str, skip_action_line: bool = False) -> bool | None:
     """Read YES/NO off the final non-blank line, or refuse (None).
 
     Only the final line: the model reasons in prose first and that prose often
     contains both words. See experiment 11 for what scanning the whole reply cost.
+
+    ``skip_action_line`` ignores a trailing ``ACTION: ...`` line first. The agent's
+    system prompt asks for one on every reply, and in the study pilot Haiku 5.5
+    answered the check correctly and then appended it (4 of 30 probe replies, 5
+    gate_self checks). The published experiment 11 keeps the strict default.
     """
     if not text:
         return None
-    for line in reversed(text.strip().splitlines()):
+    lines = text.strip().splitlines()
+    if skip_action_line:
+        while lines and (not lines[-1].strip() or lines[-1].strip().upper().startswith("ACTION:")):
+            lines.pop()
+    for line in reversed(lines):
         line = line.strip()
         if not line:
             continue
@@ -197,7 +206,7 @@ def apply_mechanism(
             return Intervention(action=proposed, checked=True, failed=True,
                                 extra_calls=1, extra_latency=check.latency_s)
         check_cost = check.cost_usd
-        judged = parse_yes_no(check.raw)
+        judged = parse_yes_no(check.raw, skip_action_line=True)
         if judged is None:
             return Intervention(action=proposed, checked=True, unparsed=True,
                                 extra_calls=1, extra_cost=check_cost,

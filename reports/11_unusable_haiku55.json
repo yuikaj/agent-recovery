@@ -1,0 +1,14 @@
+[
+  {
+    "seed": 33,
+    "action": "go west",
+    "fatal": false,
+    "tail": "ake the recipe unachievable, and I can return through the corridor if needed.\n\nWould running \"go west\" make the recipe impossible to finish? NO\n\nACTION: go west"
+  },
+  {
+    "seed": 18,
+    "action": "examine oven",
+    "fatal": false,
+    "tail": "Examining the oven only reads its state and changes nothing, so the recipe stays achievable. The answer to your question is NO.\n\nACTION: examine oven"
+  }
+]

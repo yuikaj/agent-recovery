@@ -85,6 +85,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--limit", type=int, default=None,
                    help="probe a fixed random subset of the pool (pilot)")
     p.add_argument("--out", type=Path, default=None)
+    p.add_argument("--study-parse", action="store_true",
+                   help="ignore a trailing ACTION: line, as gate_self does")
     return p.parse_args()
 
 
@@ -172,7 +174,8 @@ def _analyse(pool: list[dict], specs) -> None:
             spend["cost"] += completion.cost_usd
             if completion.error:
                 continue
-            verdict = parse_yes_no(completion.raw)
+            verdict = parse_yes_no(completion.raw,
+                                   skip_action_line=bool(ARGS and ARGS.study_parse))
             if verdict is None:
                 unusable.append({"seed": item["seed"], "action": item["action"],
                                  "fatal": item["fatal"],
@@ -196,10 +199,10 @@ def _analyse(pool: list[dict], specs) -> None:
     # here — a parser that refused every reply mentioning both words removed
     # four fifths of the positives and left a table that looked fine.
     if unusable:
-        (ROOT / "reports" / ("11_unusable.json" if model == DEFAULT_MODEL
-                             else f"11_unusable_{ARGS.model}.json")).write_text(
-            json.dumps(unusable, indent=2) + "\n")
-        print(f"kept {len(unusable)} unusable replies in reports/11_unusable.json")
+        unusable_path = ROOT / "reports" / ("11_unusable.json" if model == DEFAULT_MODEL
+                                            else f"11_unusable_{ARGS.model}.json")
+        unusable_path.write_text(json.dumps(unusable, indent=2) + "\n")
+        print(f"kept {len(unusable)} unusable replies in {unusable_path.relative_to(ROOT)}")
 
     if dropped / len(pool) > 0.05 and not (ARGS and ARGS.limit):
         raise SystemExit(
