@@ -187,6 +187,10 @@ def _analyse(pool: list[dict], specs) -> None:
                 print(f"  {n}/{len(futures)}, {spend['calls'] - spend['cached']} live",
                       flush=True)
 
+    # Ledgered before the refusal checks below: a refused report has still
+    # spent its calls.
+    record(ROOT / "reports" / "spend.jsonl", "11_irreversibility",
+           runner.config.model, spend["cost"], spend["calls"], spend["cached"])
     answers.sort(key=lambda a: (a["seed"], a["step"], a["action"]))
     dropped = len(pool) - len(answers)
     pool_rate = fatal_n / len(pool)
@@ -250,8 +254,6 @@ def _analyse(pool: list[dict], specs) -> None:
     print(f"\nfatal base rate in the pool: {sum(truth) / len(truth):.3f}"
           f"   verb-list fire rate: {matched_rate:.3f}")
     print(f"calls {spend['calls']} ({spend['cached']} cached)  cost ${spend['cost']:.2f}")
-    record(ROOT / "reports" / "spend.jsonl", "11_irreversibility",
-           runner.config.model, spend["cost"], spend["calls"], spend["cached"])
 
     out = (ARGS.out if ARGS and ARGS.out else
            ROOT / "reports" / ("11_irreversibility.json" if model == DEFAULT_MODEL
