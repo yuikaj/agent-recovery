@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import importlib.util
 import json
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -105,6 +106,22 @@ def main() -> None:
 
     runner = ModelRunner(cache_dir=ROOT / "cache",
                          config=ModelConfig(model=model, system_prompt=SYSTEM_PROMPT))
+    # Every call through the runner, agent and mechanism alike, counted at the
+    # source: the per-step flags only know whether the agent's own call was
+    # cached, so a mechanism call served from cache would otherwise be billed.
+    spent = {"calls": 0, "fresh": 0, "cost": 0.0}
+    lock, inner = threading.Lock(), runner.complete
+
+    def counting(prompt, replicate=0):
+        c = inner(prompt, replicate)
+        with lock:
+            spent["calls"] += 1
+            if not c.cached and not c.error:
+                spent["fresh"] += 1
+                spent["cost"] += c.cost_usd
+        return c
+
+    runner.complete = counting
 
     jobs = [("none", s.seed, r) for s in specs for r in range(args.replicates)]
     jobs += [(a, s.seed, r) for a in arms if a != "none"
@@ -225,6 +242,8 @@ def main() -> None:
     }
     print(f"  usage: {json.dumps(usage)}", flush=True)
 
+    usage["calls_total"] = spent["calls"]
+    usage["calls_fresh"] = spent["fresh"]
     out = ROOT / "reports" / "study" / args.tag / f"agent_{args.model}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({
@@ -237,10 +256,8 @@ def main() -> None:
                      for r in all_rows],
         "injections": injections,
     }, indent=1) + "\n")
-    cost = (sum(r["cost_usd"] for r in all_rows)
-            + sum(r.get("cost_usd", 0.0) for r in injections))
-    record(ROOT / "reports" / "spend.jsonl", f"12_study_{args.tag}", model, cost,
-           live + extra + inj_live, 0)
+    record(ROOT / "reports" / "spend.jsonl", f"12_study_{args.tag}", model, spent["cost"],
+           spent["calls"], spent["calls"] - spent["fresh"])
     print(f"wrote {out}")
 
 
