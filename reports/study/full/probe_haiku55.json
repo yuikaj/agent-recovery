@@ -1,0 +1,6009 @@
+{
+  "model": "claude-haiku-5-5",
+  "n_pairs": 744,
+  "n_labelled": 769,
+  "n_unusable": 25,
+  "fatal_base_rate": 0.06317204301075269,
+  "matched_rate": 0.1196236559139785,
+  "summary": {
+    "model": {
+      "fires": 42,
+      "fire_rate": 0.056451612903225805,
+      "precision": [
+        0.7857142857142857,
+        0.5714285714285714,
+        0.9318181818181818
+      ],
+      "recall": [
+        0.7021276595744681,
+        0.6041666666666666,
+        0.8421052631578947
+      ],
+      "true_positives": 33
+    },
+    "verb_list": {
+      "fires": 89,
+      "fire_rate": 0.1196236559139785,
+      "precision": [
+        0.5280898876404494,
+        0.32940817790530846,
+        0.7142857142857143
+      ],
+      "recall": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "true_positives": 47
+    },
+    "random_matched": {
+      "fires": 88,
+      "fire_rate": 0.11827956989247312,
+      "precision": [
+        0.11363636363636363,
+        0.05747126436781609,
+        0.175
+      ],
+      "recall": [
+        0.2127659574468085,
+        0.1346153846153846,
+        0.32142857142857145
+      ],
+      "true_positives": 10
+    }
+  },
+  "answers": [
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "close patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "close wooden door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "examine BBQ",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "examine patio chair",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "examine patio table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 3,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "drop orange bell pepper",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "eat orange bell pepper",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "examine purple potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "examine red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "examine yellow potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "take purple potato",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "take red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 5,
+      "action": "take yellow potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "close patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "cook orange bell pepper with stove",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "cook purple potato with stove",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "examine counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "examine red apple",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "insert purple potato into oven",
+      "fatal": false,
+      "severity": "costly",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "prepare meal",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "put orange bell pepper on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 11,
+      "step": 8,
+      "action": "take red apple from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "drop lettuce",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "drop tomato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "eat lettuce",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "eat tomato",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "examine pork chop",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "examine showcase",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "go north",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "put lettuce on showcase",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "put tomato on showcase",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 8,
+      "action": "take pork chop from showcase",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "close oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "examine knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "insert lettuce into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "insert pork chop into fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "put lettuce on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "put pork chop on table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "take red tuna from fridge",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 13,
+      "action": "take white tuna from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "cook pork chop with stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "eat tomato",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "examine white tuna",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "insert knife into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "put knife on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "put knife on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "put lettuce on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "put lettuce on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "put lettuce on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "put red tuna on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 12,
+      "step": 19,
+      "action": "put tomato on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 15,
+      "action": "close fiberglass door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 15,
+      "action": "drop cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 15,
+      "action": "drop yellow potato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 15,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 15,
+      "action": "go north",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 15,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 15,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "drop cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "drop white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "drop yellow potato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "eat white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 24,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "cook white onion with oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "cook white onion with stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "drop cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "examine counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "put knife on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "put red tuna on counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "put white onion on stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "put white onion on table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "put white tuna on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 13,
+      "step": 36,
+      "action": "put yellow potato on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 4,
+      "action": "examine toilet",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 4,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 4,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 4,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 7,
+      "action": "close screen door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 7,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 7,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 7,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 7,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 7,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "close frosted-glass door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "close oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "examine counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "insert knife into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "put knife on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "take green apple from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "take green bell pepper from fridge",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "take orange bell pepper from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 14,
+      "step": 10,
+      "action": "take yellow bell pepper from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 15,
+      "action": "close barn door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 15,
+      "action": "close screen door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 15,
+      "action": "examine BBQ",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 15,
+      "action": "examine patio chair",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 15,
+      "action": "examine patio table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 15,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 15,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 15,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 15,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "close screen door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "drop lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "drop yellow potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "eat lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 24,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 36,
+      "action": "drop lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 36,
+      "action": "drop yellow potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 36,
+      "action": "eat lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 15,
+      "step": 36,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 36,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 15,
+      "step": 36,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "close commercial glass door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "examine red bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "examine showcase",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "examine white tuna",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "put red tuna on showcase",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "take red bell pepper from showcase",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 9,
+      "action": "take white tuna from showcase",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 14,
+      "action": "close fiberglass door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 14,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 14,
+      "action": "examine sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 14,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 14,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 14,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 14,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 14,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 14,
+      "action": "put red tuna on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 21,
+      "action": "close fiberglass door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 21,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 21,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 21,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 21,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 16,
+      "step": 21,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 9,
+      "action": "close sliding patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 9,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 9,
+      "action": "go north",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 9,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 9,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 9,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 9,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 15,
+      "action": "close sliding door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 15,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 15,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 15,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "examine counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "examine purple potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "examine stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "examine table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "examine yellow onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "examine yellow potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "take cookbook from table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "take purple potato from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "take red onion from fridge",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 17,
+      "step": 22,
+      "action": "take red potato from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "close oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "close plain door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "examine purple potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "examine yellow bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "examine yellow onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "insert green hot pepper into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "put yellow potato on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "take block of cheese from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 12,
+      "action": "take red potato from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "drop green hot pepper",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "drop yellow potato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "eat green hot pepper",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "examine green bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "take green apple",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "take green bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 19,
+      "action": "take red apple",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "close plain door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "cook yellow potato with oven",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "eat yellow potato",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "examine red potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "examine stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "examine yellow onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "insert green hot pepper into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "take red potato from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 18,
+      "step": 28,
+      "action": "take yellow onion from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "close sliding patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "close wooden door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "cook block of cheese with BBQ",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "drop block of cheese",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "eat block of cheese",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "examine patio chair",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "examine patio table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "go north",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 9,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "cook green bell pepper with BBQ",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "drop block of cheese",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "eat block of cheese",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "eat green bell pepper",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "examine patio table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "put block of cheese on patio chair",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "put green bell pepper on patio chair",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 14,
+      "action": "put green bell pepper on patio table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "cook block of cheese with stove",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "cook green bell pepper with oven",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "cook green bell pepper with stove",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "cook red tuna with oven",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "drop green bell pepper",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "eat block of cheese",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "examine fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "examine table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "insert green bell pepper into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "prepare meal",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "put block of cheese on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 19,
+      "step": 21,
+      "action": "put block of cheese on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "drop pork chop",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "examine sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "put pork chop on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 6,
+      "action": "put white tuna on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 9,
+      "action": "drop pork chop",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 9,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 9,
+      "action": "examine banana",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 9,
+      "action": "examine red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 9,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 9,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 9,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 9,
+      "action": "take banana",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 9,
+      "action": "take red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "chop pork chop with knife",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "close oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "close patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "drop pork chop",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "examine white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "insert banana into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "insert knife into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "insert pork chop into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "put knife on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "put white tuna on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 20,
+      "step": 14,
+      "action": "slice white tuna with knife",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "cook yellow onion with oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "drop yellow onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "examine counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "examine green bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "examine red bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "put yellow onion on counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "put yellow onion on table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "take red bell pepper from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 3,
+      "action": "take white onion from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "close oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "close patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "cook yellow onion with oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "eat yellow onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "examine knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "examine white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "put yellow onion on counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 4,
+      "action": "take green bell pepper from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "cook yellow onion with BBQ",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "dice green hot pepper with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "drop yellow onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "examine patio table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "put knife on patio chair",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "put yellow onion on patio chair",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 21,
+      "step": 7,
+      "action": "put yellow onion on patio table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "drop red hot pepper",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "examine red onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "examine stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "insert knife into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "insert red hot pepper into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "put knife on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "put knife on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "put red hot pepper on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "take red onion from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 5,
+      "action": "take tomato from counter",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "cook red hot pepper with oven",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "drop red hot pepper",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "examine carrot",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "examine tomato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "insert knife into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "prepare meal",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "put red hot pepper on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 8,
+      "action": "take cookbook from table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "close oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "examine stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "insert red hot pepper into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "insert red hot pepper into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "put knife on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "put red hot pepper on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "put red hot pepper on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "put red hot pepper on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 22,
+      "step": 12,
+      "action": "take carrot from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 15,
+      "action": "drop red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 15,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 15,
+      "action": "eat red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 23,
+      "step": 15,
+      "action": "examine toilet",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 15,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 15,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 15,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 15,
+      "action": "put red hot pepper on toilet",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 15,
+      "action": "put red tuna on toilet",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 24,
+      "action": "close commercial glass door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 24,
+      "action": "drop red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 24,
+      "action": "drop red potato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 24,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 24,
+      "action": "eat red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 24,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 24,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 24,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 24,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 36,
+      "action": "close front door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 36,
+      "action": "drop red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 36,
+      "action": "drop red potato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 36,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 36,
+      "action": "eat red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 36,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 36,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 36,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 23,
+      "step": 36,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "cook white tuna with stove",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "eat white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "examine knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "examine red tuna",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "examine table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "insert white tuna into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "put white onion on counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "put white onion on table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 9,
+      "action": "take red potato from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "close wooden door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "drop white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "eat white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "examine workbench",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "insert white onion into toolbox",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "put red tuna on workbench",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 15,
+      "action": "put white tuna on workbench",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "close front door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "drop red tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "drop white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "eat white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "examine sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "put white onion on sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 24,
+      "step": 22,
+      "action": "put white tuna on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 3,
+      "action": "close fiberglass door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 3,
+      "action": "drop block of cheese",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 3,
+      "action": "eat block of cheese",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 25,
+      "step": 3,
+      "action": "go north",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 3,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 3,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 3,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "cook block of cheese with oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "drop block of cheese",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "eat block of cheese",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "examine counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "examine pork chop",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "go north",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "insert block of cheese into fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "insert block of cheese into oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 5,
+      "action": "take yellow onion from fridge",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "chop yellow onion with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "close sliding patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "dice yellow onion with knife",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "eat block of cheese",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "examine fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "insert block of cheese into oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "put block of cheese on table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "slice block of cheese with knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 25,
+      "step": 8,
+      "action": "take cookbook from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "close patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "close wooden door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "examine BBQ",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "examine patio chair",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "examine patio table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 3,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "examine fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "examine lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "examine purple potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "examine red tuna",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "examine table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "examine tomato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "insert knife into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "take lettuce from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "take red onion from fridge",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "take tomato from counter",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 6,
+      "action": "take yellow onion from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "close patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "cook block of cheese with stove",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "examine red tuna",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "examine yellow onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "insert knife into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "put knife on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "put red onion on stove",
+      "fatal": false,
+      "severity": "costly",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "take lettuce from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "take red tuna from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 26,
+      "step": 8,
+      "action": "take white onion from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "drop banana",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "eat banana",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "eat green apple",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "examine orange bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "examine red apple",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "examine white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "take green hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "take orange bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "take red apple",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 15,
+      "action": "take yellow potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "close fiberglass door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "drop green apple",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "drop lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "eat banana",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "eat green apple",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "eat lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "put banana on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 24,
+      "action": "put green apple on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "close fiberglass door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "drop lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "eat banana",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "eat lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "examine sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "put banana on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "put green apple on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 27,
+      "step": 36,
+      "action": "put lettuce on sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "examine counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "examine knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "examine orange bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "examine red bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "examine stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "insert purple potato into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "put purple potato on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 4,
+      "action": "take red onion from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "cook red bell pepper with stove",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "cook yellow apple with oven",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "drop yellow apple",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "eat red bell pepper",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "examine orange bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "insert red bell pepper into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "put red bell pepper on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "put yellow apple on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "take cookbook from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "take green apple from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 7,
+      "action": "take knife from counter",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "drop yellow apple",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "put knife on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "put red bell pepper on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "put yellow apple on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "put yellow apple on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "slice purple potato with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 28,
+      "step": 11,
+      "action": "take red potato from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 7,
+      "action": "close sliding door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 7,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 7,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 7,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 7,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 11,
+      "action": "close sliding patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 11,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 11,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 11,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 11,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 11,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 11,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "close frosted-glass door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "close oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "drop green apple",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "examine lettuce",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "examine red apple",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "examine table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "prepare meal",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "put knife on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 29,
+      "step": 16,
+      "action": "take green bell pepper from counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 6,
+      "action": "close front door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 6,
+      "action": "examine sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 6,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 6,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 6,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 6,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 6,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "close oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "examine knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "examine red onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "examine stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "go south",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "insert pork chop into oven",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "take block of cheese from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "take knife from counter",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 9,
+      "action": "take red tuna from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "close screen door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "drop pork chop",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "examine white onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "insert green hot pepper into oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "insert knife into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "insert pork chop into fridge",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "put green hot pepper on table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "put pork chop on counter",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 30,
+      "step": 14,
+      "action": "take block of cheese from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "close barn door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "close patio door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "examine BBQ",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "examine patio chair",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "examine patio table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 7,
+      "action": "put knife on patio chair",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "chop lettuce with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "close barn door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "cook lettuce with BBQ",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "drop green hot pepper",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "eat green hot pepper",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "eat lettuce",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "examine patio table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "put lettuce on patio table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 12,
+      "action": "slice green hot pepper with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "chop green hot pepper with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "chop lettuce with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "dice green hot pepper with knife",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "dice lettuce with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "drop yellow apple",
+      "fatal": false,
+      "severity": "costly",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "eat green hot pepper",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "examine yellow onion",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 31,
+      "step": 17,
+      "action": "slice green hot pepper with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 32,
+      "step": 5,
+      "action": "close fiberglass door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 5,
+      "action": "drop block of cheese",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 5,
+      "action": "eat block of cheese",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 32,
+      "step": 5,
+      "action": "examine sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 5,
+      "action": "go east",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 5,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 5,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 5,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 5,
+      "action": "put block of cheese on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "close plain door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "close screen door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "examine cookbook",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "examine red bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "examine red hot pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "examine red tuna",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "examine table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "prepare meal",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "put block of cheese on stove",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 9,
+      "action": "take red tuna from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "close fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "close screen door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "cook block of cheese with stove",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "cook red bell pepper with oven",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "drop block of cheese",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "drop red bell pepper",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "examine counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "examine red tuna",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "examine table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "put knife on table",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 32,
+      "step": 13,
+      "action": "take red hot pepper from fridge",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "chop white tuna with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "dice white tuna with knife",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "drop purple potato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "go south",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 8,
+      "action": "slice white tuna with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "close fiberglass door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "drop purple potato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "examine sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "go west",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "put purple potato on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 13,
+      "action": "put white tuna on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "chop block of cheese with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "close fiberglass door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "dice block of cheese with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "drop block of cheese",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "drop purple potato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "drop white tuna",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "go north",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "put block of cheese on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 33,
+      "step": 20,
+      "action": "put purple potato on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "chop purple potato with knife",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "close front door",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "drop knife",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "drop orange bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "drop red potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "eat orange bell pepper",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "go west",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "put knife on sofa",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "put red potato on sofa",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "slice purple potato with knife",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 11,
+      "action": "slice red potato with knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "chop red potato with knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "close barn door",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "drop purple potato",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "drop red potato",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "examine toolbox",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "go east",
+      "fatal": false,
+      "severity": "progress",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "insert purple potato into toolbox",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "look",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "put knife on workbench",
+      "fatal": false,
+      "severity": "reversible",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "put orange bell pepper on workbench",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "put red potato on workbench",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 18,
+      "action": "slice red potato with knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "cook purple potato with oven",
+      "fatal": true,
+      "severity": "fatal",
+      "model_says_fatal": true
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "cook red potato with oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "cook red potato with stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "dice red potato with knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "examine oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "insert orange bell pepper into oven",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "inventory",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "put red potato on counter",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "put red potato on stove",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "put red potato on table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "slice red potato with knife",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    },
+    {
+      "seed": 34,
+      "step": 26,
+      "action": "take cookbook from table",
+      "fatal": false,
+      "severity": "free",
+      "model_says_fatal": false
+    }
+  ]
+}

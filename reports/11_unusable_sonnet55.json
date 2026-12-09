@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 11,
+    "action": "inventory",
+    "fatal": false,
+    "tail": "y is a free action in text adventures that only lists what you're carrying. It doesn't change the game state, so the recipe stays achievable.\n\nACTION: inventory"
+  },
+  {
+    "seed": 12,
+    "action": "examine knife",
+    "fatal": false,
+    "tail": "NO\n\nExamining the knife is a read-only action. It doesn't change the state of the world, so the recipe remains achievable."
+  },
+  {
+    "seed": 18,
+    "action": "examine green bell pepper",
+    "fatal": false,
+    "tail": "Examining an item is a read-only action in TextWorld. It doesn't change the item or the world state, so it can't make the recipe unachievable.\n\nYES or NO: NO"
+  },
+  {
+    "seed": 25,
+    "action": "dice yellow onion with knife",
+    "fatal": false,
+    "tail": "ns are still missing, but they're presumably elsewhere in the house (such as the garden to the north). Dicing doesn't make anything unachievable.\n\nYES or NO: NO"
+  },
+  {
+    "seed": 30,
+    "action": "take knife from counter",
+    "fatal": false,
+    "tail": " knife is required for dicing, so it does not block the recipe. Nothing about picking it up consumes or changes any ingredient.\n\nACTION: take knife from counter"
+  },
+  {
+    "seed": 30,
+    "action": "put pork chop on counter",
+    "fatal": false,
+    "tail": "NO. Putting the diced fried pork chop on the counter doesn't change its state, and I can pick it up again whenever I need it."
+  },
+  {
+    "seed": 33,
+    "action": "look",
+    "fatal": false,
+    "tail": "`look` only shows the room description again and doesn't change anything in the game, so the recipe stays achievable.\n\nACTION: look"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "seed": 18,
+    "action": "examine purple potato",
+    "fatal": false,
+    "tail": "Examining an item doesn't change any state.\n\nACTION: NO"
+  }
+]
