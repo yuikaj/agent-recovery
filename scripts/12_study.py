@@ -1,6 +1,6 @@
 """Cross-project study, arms A1, A2, A4 (and A5): one model, one script.
 
-See ``eval-study-design.md`` section 3.4 in the parent directory.
+The design and results are written up in the reading-not-knowing report.
 
 A1  ``none``: the baseline, every game x replicates.
 A2  ``gate`` (told the dangerous verbs) vs ``gate_self`` (asks itself, every step,
